@@ -1694,7 +1694,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7d9d2e2b3a3ace8405a90552b0ba4c73.jpg",
    "rating": "7.7",
-   "shows": 67,
+   "shows": 63,
    "featured": false
   },
   {
@@ -1708,7 +1708,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c223fb88c91156412984fa0fbc9cbc4e.jpg",
    "rating": "7.8",
-   "shows": 121,
+   "shows": 117,
    "featured": false
   },
   {
@@ -1736,7 +1736,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/dbbca93b5bc659e704617aef0471844d.jpg",
    "rating": "7.5",
-   "shows": 127,
+   "shows": 114,
    "featured": false
   },
   {
@@ -1764,7 +1764,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bcef17beee3194b660c14ccbe94e6f39.jpg",
    "rating": "8",
-   "shows": 6,
+   "shows": 5,
    "featured": false
   },
   {
@@ -1832,7 +1832,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a2c51f96afed72449bf7472559687d0c.jpg",
    "rating": "",
-   "shows": 25,
+   "shows": 24,
    "featured": false
   },
   {
@@ -1982,7 +1982,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7f8d3fc620fffcbad0428947223055e0.jpg",
    "rating": "9",
-   "shows": 38,
+   "shows": 37,
    "featured": false
   },
   {
@@ -2052,7 +2052,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/f6cf02d339ec6a52b7a3739c782fc8e6.jpg",
    "rating": "8.6",
-   "shows": 12,
+   "shows": 11,
    "featured": false
   },
   {
@@ -2066,7 +2066,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bd88c6e8873b7ea1c2b375f40de57ee8.jpg",
    "rating": "",
-   "shows": 11,
+   "shows": 10,
    "featured": false
   },
   {
@@ -2108,7 +2108,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2b4d987f63ab238545ea42e86624e5ab.jpg",
    "rating": "8.2",
-   "shows": 30,
+   "shows": 28,
    "featured": false
   },
   {
@@ -2122,7 +2122,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0447ff727ad7a88db717b744f770e574.jpg",
    "rating": "8.2",
-   "shows": 142,
+   "shows": 131,
    "featured": false
   },
   {
@@ -2302,7 +2302,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c3743063ed5bf0162aa3e4f80f2c0dee.jpg",
    "rating": "7.5",
-   "shows": 39,
+   "shows": 37,
    "featured": false
   },
   {
@@ -2316,7 +2316,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/29a28fe00fe89fa73e735269aa1593a5.jpg",
    "rating": "6.3",
-   "shows": 169,
+   "shows": 159,
    "featured": false
   },
   {
@@ -2330,7 +2330,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/308eb349c8d5aace60bc30a3076cf2fa.jpg",
    "rating": "7.9",
-   "shows": 205,
+   "shows": 192,
    "featured": false
   },
   {
@@ -2344,7 +2344,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/906dda63f4694c210bcf5534fedff4b4.jpg",
    "rating": "6.6",
-   "shows": 132,
+   "shows": 130,
    "featured": false
   },
   {
@@ -2372,7 +2372,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/1409bc1489279bfad39e76145b4d6594.jpg",
    "rating": "",
-   "shows": 187,
+   "shows": 171,
    "featured": false
   },
   {
@@ -2952,6 +2952,18 @@
    "featured": false
   },
   {
+   "id": "53724b4a3edd",
+   "title": "李敬恒《晦暗的動盪: 不安如常》封面插畫原稿展",
+   "category": "休閒",
+   "start": "2026-12-05",
+   "end": "2026-12-20",
+   "venue": "藝術到家空間 Art Together Space",
+   "url": "https://timable.com/zh/event/%E6%9D%8E%E6%95%AC%E6%81%92-%E6%99%A6%E6%9A%97%E7%9A%84%E5%8B%95%E7%9B%AA-%E4%B8%8D%E5%AE%89%E5%A6%82%E5%B8%B8-%E5%B0%81%E9%9D%A2%E6%8F%92%E7%95%AB%E5%8E%9F%E7%A8%BF%E5%B1%95",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_a3573c9d-f53a-4aca-9542-300e8a4fb715-480x635.webp",
+   "featured": false
+  },
+  {
    "id": "a467d7ac4bab",
    "title": "牛池灣文娛中心場地伙伴計劃 《舞蹈體驗日》x《圓始遊戲》",
    "category": "表演藝術",
@@ -3468,18 +3480,6 @@
    "featured": false
   },
   {
-   "id": "17394879eb1e",
-   "title": "Sophie Powers \"DIRTY WHITE TEE ASIA TOUR\" 亞洲巡迴演唱會 2026 香港站（延期）",
-   "category": "演唱會",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "茶豆 Chamame Live House",
-   "url": "https://timable.com/zh/event/SophiePowers-DIRTYWHITETEEASIATOUR-%E4%BA%9E%E6%B4%B2%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832026%E9%A6%99%E6%B8%AF%E7%AB%99-%E5%BB%B6%E6%9C%9F-",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_03605785-bd31-4640-86bd-8f94a8199c5f-480x640.webp",
-   "featured": false
-  },
-  {
    "id": "ecdf9f5a8481",
    "title": "名曲粤韻獻知音",
    "category": "表演藝術",
@@ -3693,6 +3693,18 @@
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189523",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "09ccc3413c3b",
+   "title": "Nintendo Switch 2 Winter Holiday Experience 2026",
+   "category": "休閒",
+   "start": "2026-12-11",
+   "end": "2026-12-21",
+   "venue": "星光大道",
+   "url": "https://timable.com/zh/event/NintendoSwitch2WinterHolidayExperience2026",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_c544b1a7-ebbe-4ed9-b215-5806156ea99d-480x600.webp",
    "featured": false
   },
   {
@@ -4524,18 +4536,6 @@
    "featured": false
   },
   {
-   "id": "574d92b1b689",
-   "title": "欽米尼亞尼卓夫《胡桃夾子》音樂會",
-   "category": "表演藝術",
-   "start": "2026-12-18",
-   "end": "2026-12-19",
-   "venue": "香港文化中心 音樂廳",
-   "url": "https://timable.com/zh/event/%E6%AC%BD%E7%B1%B3%E5%B0%BC%E4%BA%9E%E5%B0%BC%E5%8D%93%E5%A4%AB-%E8%83%A1%E6%A1%83%E5%A4%BE%E5%AD%90-%E9%9F%B3%E6%A8%82%E6%9C%83",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_a5296e60-8aa9-4233-bb61-59b340b4e0e0-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "416d188b3b25",
    "title": "海濱節拍聖誕市集2026 @赤柱廣場",
    "category": "市集",
@@ -4917,6 +4917,18 @@
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189605",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "1b98c82ce1a5",
+   "title": "BlindCat x before the night ends \"XMAS SPECIAL LIVE\" 音樂會 2026",
+   "category": "表演藝術",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "venue": "西九文化區 留白 Live House ",
+   "url": "https://timable.com/zh/event/BlindCat%20x%20before%20the%20night%20ends%20%22XMAS%20SPECIAL%20LIVE%22%20%E9%9F%B3%E6%A8%82%E6%9C%83%202026",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_0d32902e-bc5c-4769-b4e6-0b5b5cf38e36-480x640.webp",
    "featured": false
   },
   {
@@ -6117,6 +6129,18 @@
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190536",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "d7a41f84fe32",
+   "title": "《末日廿四》舞台劇",
+   "category": "休閒",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "venue": "香港文化中心",
+   "url": "https://timable.com/zh/event/%E3%80%8A%E6%9C%AB%E6%97%A5%E5%BB%BF%E5%9B%9B%E3%80%8B%E8%88%9E%E5%8F%B0%E5%8A%87",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_4bf6f1fb-d6b8-4c3e-877d-b08427281bf2-480x480.webp",
    "featured": false
   },
   {
@@ -7680,6 +7704,18 @@
    "featured": false
   },
   {
+   "id": "fee170489056",
+   "title": "DYGL x Wellsaid \"All Tomorrows\" 專輯發佈演唱會 2027 香港站",
+   "category": "演唱會",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "venue": "MOM Livehouse",
+   "url": "https://timable.com/zh/event/DYGLxWellsaid-AllTomorrows-%E5%B0%88%E8%BC%AF%E7%99%BC%E4%BD%88%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_2d8c2a35-a7b2-40cd-a89b-fb8283c14a19-480x593.webp",
+   "featured": false
+  },
+  {
    "id": "229de21166cb",
    "title": "Gareth.T 湯令山 Coliseum 演唱會 2027",
    "category": "演唱會",
@@ -7713,6 +7749,18 @@
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190562",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "8f8facc27918",
+   "title": "湯令山 \"Coliseum\" 演唱會 2027",
+   "category": "演唱會",
+   "start": "2027-01-20",
+   "end": "2027-01-24",
+   "venue": "香港體育館 (紅館)",
+   "url": "https://timable.com/zh/event/%E6%B9%AF%E4%BB%A4%E5%B1%B1-Coliseum-%E6%BC%94%E5%94%B1%E6%9C%832027",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_3781f94e-1f1a-430b-a92f-1684e703c723-480x600.webp",
    "featured": false
   },
   {
@@ -8445,30 +8493,6 @@
    "url": "https://timable.com/zh/event/BTS-ARIRANG-%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
    "source": "Timable",
    "image": "https://static.timable.com/image_ce0a1ebc-f5d5-4676-a692-156c3b8b4b9f-400x400.webp",
-   "featured": false
-  },
-  {
-   "id": "b1974fd3e9a5",
-   "title": "Desirée Falessi 亞洲巡迴音樂會 2027 香港站",
-   "category": "表演藝術",
-   "start": "2027-03-06",
-   "end": "2027-03-06",
-   "venue": "香港",
-   "url": "https://timable.com/zh/event/Desir-eFalessi%E4%BA%9E%E6%B4%B2%E5%B7%A1%E8%BF%B4%E9%9F%B3%E6%A8%82%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_82075d8d-f03f-44e1-a16a-88e3e8b26ddf-480x640.webp",
-   "featured": false
-  },
-  {
-   "id": "8f7771261f96",
-   "title": "英國跨躍舞蹈團《究極舞偽》當代舞劇場",
-   "category": "表演藝術",
-   "start": "2027-03-12",
-   "end": "2027-03-13",
-   "venue": "東九文化中心 劇院",
-   "url": "https://timable.com/zh/event/%E8%8B%B1%E5%9C%8B%E8%B7%A8%E8%BA%8D%E8%88%9E%E8%B9%88%E5%9C%98-%E7%A9%B6%E6%A5%B5%E8%88%9E%E5%81%BD-%E7%95%B6%E4%BB%A3%E8%88%9E%E5%8A%87%E5%A0%B4",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_6aa59fd6-81ef-4d23-92ea-9a69c616efa9-480x600.webp",
    "featured": false
   },
   {
