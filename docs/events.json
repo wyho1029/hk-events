@@ -1335,7 +1335,7 @@
   },
   {
    "id": "fd1f285e1df3",
-   "title": "迪士尼樂園 Step Into Christmas Magic 聖誕企劃 2026 @SOGO",
+   "title": "迪士尼樂園 Step Into Christmas Magic 聖誕打卡裝置 2026 @SOGO",
    "category": "休閒",
    "start": "2026-11-24",
    "end": "2027-01-03",
@@ -1618,7 +1618,7 @@
    "venue": "大館",
    "url": "https://timable.com/zh/event/%E5%B0%8F%E5%BF%83%E6%84%8F-%E5%A4%A7%E7%9C%BE%E6%A8%822026",
    "source": "Timable",
-   "image": "https://static.timable.com/image_f8280855-a616-4b36-82d4-a0407f2bab5a-480x320.webp",
+   "image": "https://static.timable.com/image_49feb966-b892-4929-b297-76a87f5218da-480x320.webp",
    "featured": false
   },
   {
@@ -1660,20 +1660,6 @@
    "featured": false
   },
   {
-   "id": "86a78d1eee0d",
-   "title": "Look Back 驀然回首",
-   "category": "電影",
-   "start": "2026-12-02",
-   "end": "2027-01-01",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/73473",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/ccecd2f884d5018f2cacfa2ab5016b5f.jpg",
-   "rating": "",
-   "shows": 1,
-   "featured": false
-  },
-  {
    "id": "e28dd04896d6",
    "title": "《翠韻縈牽聚群星》粵劇折子戲",
    "category": "表演藝術",
@@ -1710,7 +1696,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2dbfbd6bfdaf0026036e543b175b00b8.jpg",
    "rating": "",
-   "shows": 16,
+   "shows": 15,
    "featured": false
   },
   {
@@ -1738,7 +1724,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7d9d2e2b3a3ace8405a90552b0ba4c73.jpg",
    "rating": "7.7",
-   "shows": 59,
+   "shows": 54,
    "featured": false
   },
   {
@@ -1752,7 +1738,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c223fb88c91156412984fa0fbc9cbc4e.jpg",
    "rating": "7.8",
-   "shows": 113,
+   "shows": 108,
    "featured": false
   },
   {
@@ -1780,7 +1766,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/dbbca93b5bc659e704617aef0471844d.jpg",
    "rating": "7.5",
-   "shows": 124,
+   "shows": 108,
    "featured": false
   },
   {
@@ -1808,7 +1794,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bcef17beee3194b660c14ccbe94e6f39.jpg",
    "rating": "8",
-   "shows": 6,
+   "shows": 5,
    "featured": false
   },
   {
@@ -1850,7 +1836,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a2c51f96afed72449bf7472559687d0c.jpg",
    "rating": "",
-   "shows": 25,
+   "shows": 24,
    "featured": false
   },
   {
@@ -1918,7 +1904,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/86c72ba1c1b1c582b4336e9a4697e6cb.jpg",
    "rating": "7.4",
-   "shows": 49,
+   "shows": 47,
    "featured": false
   },
   {
@@ -2012,7 +1998,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7f8d3fc620fffcbad0428947223055e0.jpg",
    "rating": "9",
-   "shows": 35,
+   "shows": 34,
    "featured": false
   },
   {
@@ -2108,7 +2094,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bd88c6e8873b7ea1c2b375f40de57ee8.jpg",
    "rating": "",
-   "shows": 11,
+   "shows": 10,
    "featured": false
   },
   {
@@ -2150,7 +2136,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2b4d987f63ab238545ea42e86624e5ab.jpg",
    "rating": "8.6",
-   "shows": 29,
+   "shows": 27,
    "featured": false
   },
   {
@@ -2164,7 +2150,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0447ff727ad7a88db717b744f770e574.jpg",
    "rating": "8.2",
-   "shows": 133,
+   "shows": 123,
    "featured": false
   },
   {
@@ -2260,7 +2246,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/4e0555a61b98b974163202534082d55b.jpg",
    "rating": "6.8",
-   "shows": 92,
+   "shows": 86,
    "featured": false
   },
   {
@@ -2358,7 +2344,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c3743063ed5bf0162aa3e4f80f2c0dee.jpg",
    "rating": "7.5",
-   "shows": 38,
+   "shows": 36,
    "featured": false
   },
   {
@@ -2372,19 +2358,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/29a28fe00fe89fa73e735269aa1593a5.jpg",
    "rating": "6.3",
-   "shows": 169,
-   "featured": false
-  },
-  {
-   "id": "e803e7b42770",
-   "title": "靳埭強 × 靳杰強 × 陳漢標 × 又一山人「我法同源」兄弟師友展",
-   "category": "休閒",
-   "start": "2026-12-02",
-   "end": "2026-12-30",
-   "venue": "Touch Gallery 204",
-   "url": "https://timable.com/zh/event/%E9%9D%B3%E5%9F%AD%E5%BC%B7-%E9%9D%B3%E6%9D%B0%E5%BC%B7-%E9%99%B3%E6%BC%A2%E6%A8%99-%E5%8F%88%E4%B8%80%E5%B1%B1%E4%BA%BA-%E6%88%91%E6%B3%95%E5%90%8C%E6%BA%90-%E5%85%84%E5%BC%9F%E5%B8%AB%E5%8F%8B%E5%B1%95",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_040b003d-b826-45c3-a578-c4c39d41183a-480x640.webp",
+   "shows": 156,
    "featured": false
   },
   {
@@ -2398,7 +2372,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/308eb349c8d5aace60bc30a3076cf2fa.jpg",
    "rating": "7.9",
-   "shows": 196,
+   "shows": 184,
    "featured": false
   },
   {
@@ -2412,7 +2386,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/906dda63f4694c210bcf5534fedff4b4.jpg",
    "rating": "6.6",
-   "shows": 129,
+   "shows": 124,
    "featured": false
   },
   {
@@ -2440,7 +2414,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/1409bc1489279bfad39e76145b4d6594.jpg",
    "rating": "",
-   "shows": 179,
+   "shows": 163,
    "featured": false
   },
   {
@@ -2561,6 +2535,18 @@
    "url": "https://timable.com/zh/event/Clockenflap%E9%9F%B3%E6%A8%82%E5%8F%8A%E8%97%9D%E8%A1%93%E7%AF%802026",
    "source": "Timable",
    "image": "https://static.timable.com/image_bfeae0a2-f529-475c-a1de-4ae9405eda1d-480x480.webp",
+   "featured": false
+  },
+  {
+   "id": "bff4167a8992",
+   "title": "FIRSTS 香港古籍展 2026",
+   "category": "休閒",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "venue": "香港海事博物館",
+   "url": "https://timable.com/zh/event/FIRSTS%E9%A6%99%E6%B8%AF%E5%8F%A4%E7%B1%8D%E5%B1%952026",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_e5a2bbef-b000-497e-ac44-f5b65d2343e3-480x640.webp",
    "featured": false
   },
   {
@@ -2753,18 +2739,6 @@
    "url": "https://www.facebook.com/share/17hFjRZifv/",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "4b92f4c007db",
-   "title": "Clockenflap Official Afterparty 2026",
-   "category": "休閒",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "venue": "Soho House 29/F & 30/F",
-   "url": "https://timable.com/zh/event/S2xCantomania-OfficialClockenflapAfterparty",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_6e2323a1-2d6a-48ac-893b-75068199a770-480x600.webp",
    "featured": false
   },
   {
@@ -4340,18 +4314,6 @@
    "featured": false
   },
   {
-   "id": "ff5d932e96fb",
-   "title": "ULTRAMAN「人間體」展覽",
-   "category": "展覽",
-   "start": "2026-12-15",
-   "end": "2026-12-29",
-   "venue": "BELOWGROUND",
-   "url": "https://timable.com/zh/event/ULTRAMAN-%E4%BA%BA%E9%96%93%E9%AB%94-%E5%B1%95%E8%A6%BD",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_d7125d5c-1d57-476a-a12d-a39e7a28312c-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "715e3e310af7",
    "title": "《鄧穎潔師生好友粵藝匯演2026》粵劇折子戲及粵曲演唱會",
    "category": "表演藝術",
@@ -5456,6 +5418,18 @@
    "featured": false
   },
   {
+   "id": "7512cd2a97a6",
+   "title": "Tim & Friends 《平安夜 ALL STAR 棟篤笑 PARTY》",
+   "category": "休閒",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "venue": "The Phoenix 21/F",
+   "url": "https://timable.com/zh/event/Tim-Friends-%E5%B9%B3%E5%AE%89%E5%A4%9CALLSTAR%E6%A3%9F%E7%AF%A4%E7%AC%91PARTY-",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_eb7464f9-2317-439d-a9ce-3aa9e46885bc-480x360.webp",
+   "featured": false
+  },
+  {
    "id": "4f24b3951eb4",
    "title": "《名劇名曲與眾同樂》粵劇折子戲及粵曲演唱會",
    "category": "表演藝術",
@@ -6233,6 +6207,18 @@
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189608",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "06cb7b027367",
+   "title": "Tim《爆笑館偷走了2026 2027 倒數趣》表演",
+   "category": "休閒",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "venue": "the Hive",
+   "url": "https://timable.com/zh/event/Tim-%E7%88%86%E7%AC%91%E9%A4%A8%E5%81%B7%E8%B5%B0%E4%BA%8620262027%E5%80%92%E6%95%B8%E8%B6%A3-%E8%A1%A8%E6%BC%94",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_05a594f2-3357-4000-bc0d-d33828171bb4-480x360.webp",
    "featured": false
   },
   {
@@ -8828,6 +8814,18 @@
    "featured": false
   },
   {
+   "id": "cee4c5a194f4",
+   "title": "EVAN \"EVERLASTING\" FAN LIVE 2026 香港站",
+   "category": "休閒",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "venue": "亞洲國際博覽館 Hall 10",
+   "url": "https://timable.com/zh/event/EVAN-EVERLASTING-FANLIVE2026%E9%A6%99%E6%B8%AF%E7%AB%99",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_28bd8854-4fab-4e36-aedb-7a4e699115fc-480x600.webp",
+   "featured": false
+  },
+  {
    "id": "6c43369432df",
    "title": "共舞無界系列《影合作用》(階段性展演) (暫名)",
    "category": "休閒",
@@ -8849,6 +8847,30 @@
    "url": "https://timable.com/zh/event/BTS-ARIRANG-%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
    "source": "Timable",
    "image": "https://static.timable.com/image_ce0a1ebc-f5d5-4676-a692-156c3b8b4b9f-400x400.webp",
+   "featured": false
+  },
+  {
+   "id": "753f17321344",
+   "title": "港樂《貝九之夜》音樂會",
+   "category": "表演藝術",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "venue": "香港大學 百周年校園 李兆基會議中心大會堂",
+   "url": "https://timable.com/zh/event/%E6%B8%AF%E6%A8%82x%E6%B8%AF%E5%A4%A7%E7%B9%86%E6%80%9D%E6%A8%82%E5%AD%A3-%E8%B2%9D%E4%B9%9D%E4%B9%8B%E5%A4%9C-%E9%9F%B3%E6%A8%82%E6%9C%83",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_f80377c2-2278-4b82-a9a4-cbd816679ec5-200x300.webp",
+   "featured": false
+  },
+  {
+   "id": "c42208eab378",
+   "title": "鄭凱名《反轉朋友圈・是但噏》棟篤笑",
+   "category": "休閒",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "venue": "新光戲院",
+   "url": "https://timable.com/zh/event/%E9%84%AD%E5%87%B1%E5%90%8D-%E5%8F%8D%E8%BD%89%E6%9C%8B%E5%8F%8B%E5%9C%88-%E6%98%AF%E4%BD%86%E5%99%8F-%E6%A3%9F%E7%AF%A4%E7%AC%91",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_15b72953-63fa-4ec0-b587-315cdc9c37c7-480x640.webp",
    "featured": false
   },
   {
