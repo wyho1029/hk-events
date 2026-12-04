@@ -22,7 +22,7 @@
    "venue": "舊油麻地警署",
    "url": "https://fpf.ccidahk.gov.hk/tc/ymtps/ymtps.html#",
    "source": "盛事之都",
-   "image": "https://cms.brandhk.gov.hk/images/default-source/about-brandhk/17beb7ccf-3776-45cb-9387-14a9cf359796.jpg",
+   "image": "https://www.brandhk.gov.hk/images/default-source/about-brandhk/17beb7ccf-3776-45cb-9387-14a9cf359796.jpg",
    "featured": true
   },
   {
@@ -46,7 +46,7 @@
    "venue": "香港故宮文化博物館",
    "url": "https://www.hkpm.org.hk/tc/exhibition/the-hong-kong-jockey-club-series-the-forbidden-city-and-the-world-cultural-encounters",
    "source": "盛事之都",
-   "image": "https://cms.brandhk.gov.hk/images/default-source/about-brandhk/g1-kv-1600x900.jpg",
+   "image": "https://www.brandhk.gov.hk/images/default-source/about-brandhk/g1-kv-1600x900.jpg",
    "featured": true
   },
   {
@@ -634,7 +634,7 @@
    "venue": "香港故宮文化博物館",
    "url": "https://www.hkpm.org.hk/tc/exhibition/qing-court-in-four-seasons-life-and-culture-of-the-imperial-household",
    "source": "盛事之都",
-   "image": "https://cms.brandhk.gov.hk/images/default-source/event-photos/qing-court-in-four-seasons.jpg",
+   "image": "https://www.brandhk.gov.hk/images/default-source/event-photos/qing-court-in-four-seasons.jpg",
    "featured": true
   },
   {
@@ -1154,6 +1154,18 @@
    "featured": false
   },
   {
+   "id": "aa2272d196c2",
+   "title": "愉景灣 Winter Wonderland 意式冬日慶典 2026",
+   "category": "休閒",
+   "start": "2026-11-20",
+   "end": "2026-12-26",
+   "venue": "愉景廣場、愉景北商場及D’Deck",
+   "url": "https://timable.com/zh/event/%E6%84%89%E6%99%AF%E7%81%A3WinterWonderland%E6%84%8F%E5%BC%8F%E5%86%AC%E6%97%A5%E6%85%B6%E5%85%B82026",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_9a784376-74b2-48ac-8ca0-6b59e1e65717-480x270.webp",
+   "featured": false
+  },
+  {
    "id": "55223666b26c",
    "title": "\"THE GUNDAM BASE HONG KONG \" 展覽 @啟德雙子匯",
    "category": "展覽",
@@ -1550,18 +1562,6 @@
    "featured": false
   },
   {
-   "id": "2634a041d068",
-   "title": "「匯流: 燈塔」藝術展覽",
-   "category": "展覽",
-   "start": "2026-11-28",
-   "end": "2027-01-24",
-   "venue": "齊亮畫廊 BLINK Art Gallery (黃竹坑)",
-   "url": "https://timable.com/zh/event/Confluence-Lighthouse-%E5%8C%AF%E6%B5%81-%E7%87%88%E5%A1%94-%E8%97%9D%E8%A1%93%E5%B1%95%E8%A6%BD%E5%8F%8A%E5%86%A5%E6%83%B3%E5%B7%A5%E4%BD%9C%E5%9D%8A-",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_ad0c3844-a115-40ae-9483-15c38d42903d-480x320.webp",
-   "featured": false
-  },
-  {
    "id": "ae7194351bc8",
    "title": "上環文娛中心場地夥伴計劃︰大歷史話劇《萬曆十五年》",
    "category": "表演藝術",
@@ -1738,7 +1738,7 @@
    "venue": "香港藝術館",
    "url": "https://hk.art.museum/tc/web/ma/exhibitions-and-events/conversing_colours.html",
    "source": "盛事之都",
-   "image": "https://cms.brandhk.gov.hk/images/default-source/event-photos/conversing-colours.jpg",
+   "image": "https://www.brandhk.gov.hk/images/default-source/event-photos/conversing-colours.jpg",
    "featured": true
   },
   {
@@ -1922,7 +1922,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fb96a8dfc093dbc2e60095b677d071d0.jpg",
    "rating": "9.1",
-   "shows": 105,
+   "shows": 95,
    "featured": false
   },
   {
@@ -1962,7 +1962,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a805d606ee6243f5d73422e33186470a.jpg",
    "rating": "",
-   "shows": 16,
+   "shows": 15,
    "featured": false
   },
   {
@@ -1976,7 +1976,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2dbfbd6bfdaf0026036e543b175b00b8.jpg",
    "rating": "",
-   "shows": 10,
+   "shows": 7,
    "featured": false
   },
   {
@@ -2004,7 +2004,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7d9d2e2b3a3ace8405a90552b0ba4c73.jpg",
    "rating": "7.7",
-   "shows": 41,
+   "shows": 39,
    "featured": false
   },
   {
@@ -2042,7 +2042,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c223fb88c91156412984fa0fbc9cbc4e.jpg",
    "rating": "7.8",
-   "shows": 115,
+   "shows": 110,
    "featured": false
   },
   {
@@ -2056,7 +2056,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/dbbca93b5bc659e704617aef0471844d.jpg",
    "rating": "7.5",
-   "shows": 58,
+   "shows": 52,
    "featured": false
   },
   {
@@ -2070,7 +2070,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bcef17beee3194b660c14ccbe94e6f39.jpg",
    "rating": "8",
-   "shows": 5,
+   "shows": 4,
    "featured": false
   },
   {
@@ -2084,7 +2084,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0985dca7d2158b605b507bb633dccbbd.jpg",
    "rating": "7.2",
-   "shows": 3,
+   "shows": 2,
    "featured": false
   },
   {
@@ -2098,7 +2098,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fc865e2c6ec05b0198d0042618396c95.jpg",
    "rating": "",
-   "shows": 43,
+   "shows": 40,
    "featured": false
   },
   {
@@ -2150,7 +2150,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/aaac747d528c9f6bfcb4e38f12794042.jpg",
    "rating": "",
-   "shows": 43,
+   "shows": 41,
    "featured": false
   },
   {
@@ -2218,7 +2218,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/86c72ba1c1b1c582b4336e9a4697e6cb.jpg",
    "rating": "7.4",
-   "shows": 33,
+   "shows": 31,
    "featured": false
   },
   {
@@ -2232,7 +2232,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/817acb7b9f39aa68d68fd159a1831090.jpg",
    "rating": "",
-   "shows": 134,
+   "shows": 126,
    "featured": false
   },
   {
@@ -2264,20 +2264,6 @@
    "featured": false
   },
   {
-   "id": "ac129ee26142",
-   "title": "新世紀福音戰士新劇場版：終",
-   "category": "電影",
-   "start": "2026-12-04",
-   "end": "2027-01-03",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/57029",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/875b0033906096d5feed7a4d4f671f18.jpg",
-   "rating": "8.5",
-   "shows": 1,
-   "featured": false
-  },
-  {
    "id": "b656b61408bb",
    "title": "星聲夢裡人",
    "category": "電影",
@@ -2302,7 +2288,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7f8d3fc620fffcbad0428947223055e0.jpg",
    "rating": "9",
-   "shows": 27,
+   "shows": 17,
    "featured": false
   },
   {
@@ -2400,7 +2386,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2b4d987f63ab238545ea42e86624e5ab.jpg",
    "rating": "8.6",
-   "shows": 23,
+   "shows": 21,
    "featured": false
   },
   {
@@ -2414,7 +2400,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0447ff727ad7a88db717b744f770e574.jpg",
    "rating": "8.2",
-   "shows": 124,
+   "shows": 119,
    "featured": false
   },
   {
@@ -2494,7 +2480,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/4e0555a61b98b974163202534082d55b.jpg",
    "rating": "7.9",
-   "shows": 97,
+   "shows": 89,
    "featured": false
   },
   {
@@ -2508,7 +2494,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/4fea0928cd2c4fbff14609da6d92f52a.jpg",
    "rating": "7",
-   "shows": 6,
+   "shows": 4,
    "featured": false
   },
   {
@@ -2618,7 +2604,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c3743063ed5bf0162aa3e4f80f2c0dee.jpg",
    "rating": "7.5",
-   "shows": 22,
+   "shows": 20,
    "featured": false
   },
   {
@@ -2632,7 +2618,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/29a28fe00fe89fa73e735269aa1593a5.jpg",
    "rating": "6.3",
-   "shows": 106,
+   "shows": 97,
    "featured": false
   },
   {
@@ -2646,7 +2632,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/308eb349c8d5aace60bc30a3076cf2fa.jpg",
    "rating": "7.9",
-   "shows": 143,
+   "shows": 140,
    "featured": false
   },
   {
@@ -2672,7 +2658,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/906dda63f4694c210bcf5534fedff4b4.jpg",
    "rating": "6.6",
-   "shows": 84,
+   "shows": 81,
    "featured": false
   },
   {
@@ -2700,7 +2686,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/1409bc1489279bfad39e76145b4d6594.jpg",
    "rating": "",
-   "shows": 140,
+   "shows": 133,
    "featured": false
   },
   {
@@ -3208,6 +3194,18 @@
    "featured": false
   },
   {
+   "id": "f8161d421ec4",
+   "title": "《GIVEN》COSMETIC COLLABORATION 期間限定店",
+   "category": "休閒",
+   "start": "2026-12-06",
+   "end": "2027-01-03",
+   "venue": "INCUBASE Arena (新址)",
+   "url": "https://timable.com/zh/event/GIVEN-COSMETICCOLLABORATION%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E5%BA%97",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_92beed21-b258-4e19-bea7-49db33d272df-480x600.webp",
+   "featured": false
+  },
+  {
    "id": "559352b89bfe",
    "title": "《南北箏韻古今情》— 新聲箏樂三十週年音樂會",
    "category": "表演藝術",
@@ -3576,7 +3574,7 @@
    "venue": "啟德體藝館",
    "url": "https://www.worldtabletennis.com/hongkong",
    "source": "盛事之都",
-   "image": "https://cms.brandhk.gov.hk/images/default-source/event-photos/wtt-finals-hong-kong-2026.jpg",
+   "image": "https://www.brandhk.gov.hk/images/default-source/event-photos/wtt-finals-hong-kong-2026.jpg",
    "featured": true
   },
   {
@@ -3772,6 +3770,18 @@
    "featured": false
   },
   {
+   "id": "e56333d0e323",
+   "title": "Pixar 聖誕市集 2026",
+   "category": "市集",
+   "start": "2026-12-11",
+   "end": "2027-01-03",
+   "venue": "AIRSIDE 地下 露天廣場",
+   "url": "https://timable.com/zh/event/Pixar%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%862026",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_b1a6e987-a45f-4ddb-916e-3d23827a3629-480x339.webp",
+   "featured": false
+  },
+  {
    "id": "d7c512b656f9",
    "title": "Powermusic第十七屆流行歌曲觀摩會(Part 2)",
    "category": "休閒",
@@ -3912,7 +3922,7 @@
    "venue": "大館",
    "url": "https://www.taikwun.hk/zh/whats-on/detail/circus-plays-2026/1855",
    "source": "盛事之都",
-   "image": "https://cms.brandhk.gov.hk/images/default-source/event-photos/circus-plays-2026.jpg",
+   "image": "https://www.brandhk.gov.hk/images/default-source/event-photos/circus-plays-2026.jpg",
    "featured": true
   },
   {
@@ -5008,18 +5018,6 @@
    "featured": false
   },
   {
-   "id": "da6b38c18f2b",
-   "title": "一舖合唱團 冬季演出 2026",
-   "category": "表演藝術",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "藝穗會 奶庫",
-   "url": "https://timable.com/zh/event/%E4%B8%80%E8%88%96%E5%90%88%E5%94%B1%E5%9C%98%E5%86%AC%E5%AD%A3%E6%BC%94%E5%87%BA2026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_b4a08b69-700e-4f61-95e9-80964724d8f5-480x640.webp",
-   "featured": false
-  },
-  {
    "id": "a9179e06e469",
    "title": "五味人生—意大利風情：《單車竊賊》（2K修復版）",
    "category": "體育",
@@ -5281,6 +5279,18 @@
    "url": "https://timable.com/zh/event/CAROL-%E5%BF%83%E7%B9%AB%E5%BF%83%E5%86%AC%E6%97%A5%E9%80%81%E6%9A%96-%E6%85%88%E5%96%84%E9%9F%B3%E6%A8%82%E6%9C%83",
    "source": "Timable",
    "image": "https://static.timable.com/image_0ecdf4a7-7061-417f-87c9-0e6af0724de7-480x663.webp",
+   "featured": false
+  },
+  {
+   "id": "9d3925a7da6e",
+   "title": "Good Stuff 聖誕市集 2026",
+   "category": "市集",
+   "start": "2026-12-20",
+   "end": "2026-12-23",
+   "venue": "南豐紗廠",
+   "url": "https://timable.com/zh/event/GoodStuff%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%862026",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_cac735c8-8922-4c31-b5ef-097466a90df0-480x640.webp",
    "featured": false
   },
   {
@@ -5701,18 +5711,6 @@
    "url": "https://www.lcsd.gov.hk/tc/ticket/index.html",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "8700cb7431a5",
-   "title": "張蔓姿 x Nancy Kwai x Young Hysan x YinJ x 關立「Poussière d'Étoiles」Gen Z 限定聖誕舞會",
-   "category": "休閒",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "venue": "PMQ 元創方 1/F The QUBE",
-   "url": "https://timable.com/zh/event/GigiCheung%E5%BC%B5%E8%94%93%E5%A7%BFxNancyKwai%E6%AD%B8%E7%B6%BD%E5%B6%A2xYoungHysanxYinJxPaulKwan%E9%97%9C%E7%AB%8B-Poussi-red--toiles-GenZ%E9%99%90%E5%AE%9A%E8%81%96%E8%AA%95%E8%88%9E%E6%9C%83",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_4dda15dd-8af7-4a5f-a184-cb41b21a6fcb-480x270.webp",
    "featured": false
   },
   {
@@ -7576,6 +7574,18 @@
    "featured": false
   },
   {
+   "id": "deee9abbf361",
+   "title": "「工筆賞心」高美慶教授藏品捐贈展覽",
+   "category": "展覽",
+   "start": "2027-01-08",
+   "end": "2027-04-19",
+   "venue": "香港中文大學 文物館 展廳I",
+   "url": "https://timable.com/zh/event/%E5%B7%A5%E7%AD%86%E8%B3%9E%E5%BF%83-%E9%AB%98%E7%BE%8E%E6%85%B6%E6%95%99%E6%8E%88%E8%97%8F%E5%93%81%E6%8D%90%E8%B4%88%E5%B1%95%E8%A6%BD",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_7d97e970-fc6f-47d5-8a0a-5febf7bb2efb-480x600.webp",
+   "featured": false
+  },
+  {
    "id": "1e67316ff913",
    "title": "五味人生—意大利風情：《生命中的最痛》（4K修復版）",
    "category": "休閒",
@@ -8248,18 +8258,6 @@
    "featured": false
   },
   {
-   "id": "26bb25425f18",
-   "title": "《銀髮婆婆與小白貓的秘密》戲偶劇場 @藝穗節27",
-   "category": "表演藝術",
-   "start": "2027-01-16",
-   "end": "2027-01-16",
-   "venue": "藝穗會 地下劇場",
-   "url": "https://timable.com/zh/event/%E9%8A%80%E9%AB%AE%E5%A9%86%E5%A9%86%E8%88%87%E5%B0%8F%E7%99%BD%E8%B2%93%E7%9A%84%E7%A7%98%E5%AF%86-%E6%88%B2%E5%81%B6%E5%8A%87%E5%A0%B4-%E8%97%9D%E7%A9%97%E7%AF%8027",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_91fb752f-7bf1-40e5-a90b-43f3b60d503d-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "9f0a0550fb26",
    "title": "「冬日開懷集」系列: 泡泡實驗室《玩轉太空泡泡Show》（澳洲）",
    "category": "休閒",
@@ -8605,18 +8603,6 @@
    "url": "https://www.lcsd.gov.hk/fp/tc/listing.html?id=101",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "389dbbbe2aa2",
-   "title": "動物詩人《尾巴》劇場",
-   "category": "表演藝術",
-   "start": "2027-01-22",
-   "end": "2027-01-31",
-   "venue": "牛棚藝術村 牛棚劇場",
-   "url": "https://timable.com/zh/event/%E6%88%BF%E4%BF%8A%E6%96%87-%E5%B0%BE%E5%B7%B4-%E5%8A%87%E5%A0%B4-%E8%97%9D%E5%90%9B%E5%AD%90%E5%8A%87%E5%9C%98",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_30fae45a-b91d-4a7e-bac1-e3b0722c9562-480x603.webp",
    "featured": false
   },
   {
@@ -9277,6 +9263,18 @@
    "url": "https://www.hkphil.org/tc/concert/jockey-club-masters-series-gustavo-dudamel-beethoven-9-with-hk-phil",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "ee3f68ba7a3f",
+   "title": "Ani-Territory 動漫祭 (AT05)",
+   "category": "休閒",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "venue": "合和酒店 大禮堂",
+   "url": "https://timable.com/zh/event/Ani-Territory%E5%8B%95%E6%BC%AB%E7%A5%AD-AT05-",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_907f45a2-c92d-4c17-ac6b-957318407659-480x853.webp",
    "featured": false
   },
   {
