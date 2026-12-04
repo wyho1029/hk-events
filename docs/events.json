@@ -22,7 +22,7 @@
    "venue": "舊油麻地警署",
    "url": "https://fpf.ccidahk.gov.hk/tc/ymtps/ymtps.html#",
    "source": "盛事之都",
-   "image": "https://www.brandhk.gov.hk/images/default-source/about-brandhk/17beb7ccf-3776-45cb-9387-14a9cf359796.jpg",
+   "image": "https://cms.brandhk.gov.hk/images/default-source/about-brandhk/17beb7ccf-3776-45cb-9387-14a9cf359796.jpg",
    "featured": true
   },
   {
@@ -46,7 +46,7 @@
    "venue": "香港故宮文化博物館",
    "url": "https://www.hkpm.org.hk/tc/exhibition/the-hong-kong-jockey-club-series-the-forbidden-city-and-the-world-cultural-encounters",
    "source": "盛事之都",
-   "image": "https://www.brandhk.gov.hk/images/default-source/about-brandhk/g1-kv-1600x900.jpg",
+   "image": "https://cms.brandhk.gov.hk/images/default-source/about-brandhk/g1-kv-1600x900.jpg",
    "featured": true
   },
   {
@@ -634,7 +634,7 @@
    "venue": "香港故宮文化博物館",
    "url": "https://www.hkpm.org.hk/tc/exhibition/qing-court-in-four-seasons-life-and-culture-of-the-imperial-household",
    "source": "盛事之都",
-   "image": "https://www.brandhk.gov.hk/images/default-source/event-photos/qing-court-in-four-seasons.jpg",
+   "image": "https://cms.brandhk.gov.hk/images/default-source/event-photos/qing-court-in-four-seasons.jpg",
    "featured": true
   },
   {
@@ -1298,6 +1298,18 @@
    "featured": false
   },
   {
+   "id": "d0bef245eb37",
+   "title": "\"X’MAS GIFT STREET\" 市集 2026",
+   "category": "市集",
+   "start": "2026-11-23",
+   "end": "2027-01-04",
+   "venue": "上水廣場 L2 中庭",
+   "url": "https://timable.com/zh/event/LANDMARKNORTHX-MASGIFTSTREET-%E4%B8%8A%E6%B0%B4%E5%BB%A3%E5%A0%B4",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_6d5ffab8-46fa-4e56-b734-d602d0f997a3-480x360.webp",
+   "featured": false
+  },
+  {
    "id": "8e456251fd91",
    "title": "Snoopy 聖誕夢幻小鎮 2026 @上水廣場",
    "category": "休閒",
@@ -1738,7 +1750,7 @@
    "venue": "香港藝術館",
    "url": "https://hk.art.museum/tc/web/ma/exhibitions-and-events/conversing_colours.html",
    "source": "盛事之都",
-   "image": "https://www.brandhk.gov.hk/images/default-source/event-photos/conversing-colours.jpg",
+   "image": "https://cms.brandhk.gov.hk/images/default-source/event-photos/conversing-colours.jpg",
    "featured": true
   },
   {
@@ -1798,7 +1810,7 @@
    "venue": "合和商場 3/F 中庭",
    "url": "https://timable.com/zh/event/%E8%81%96%E8%AA%95%E7%8B%82%E6%AD%A1%E5%BD%88%E8%B7%B3%E5%98%89%E5%B9%B4%E8%8F%AF2026-%E5%90%88%E5%92%8C%E5%95%86%E5%A0%B4",
    "source": "Timable",
-   "image": "https://static.timable.com/image_31bfef08-e7da-4dda-9bff-cd7910e71f73-480x330.webp",
+   "image": "https://static.timable.com/image_b3c2e341-a7d5-444b-adf3-033ff13eaac0-480x320.webp",
    "featured": false
   },
   {
@@ -1826,16 +1838,16 @@
    "featured": false
   },
   {
-   "id": "901e9c1e8175",
-   "title": "BRUNELLO：築夢人生",
+   "id": "e08a09749d60",
+   "title": "92黑玫瑰對黑玫瑰",
    "category": "電影",
    "start": "2026-12-04",
    "end": "2027-01-03",
    "venue": "",
-   "url": "https://wmoov.com/movie/details/74064",
+   "url": "https://wmoov.com/movie/details/13637",
    "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/b592ea809c07696132745f4e6a50a2f9.jpg",
-   "rating": "",
+   "image": "https://wmoov.com/assets/poster/1b95cd01c712148d139e86cce2b638da.jpg",
+   "rating": "6.5",
    "shows": 1,
    "featured": false
   },
@@ -1864,15 +1876,27 @@
    "featured": false
   },
   {
-   "id": "01e1cd917904",
-   "title": "《好聲音說故事演唱會》",
-   "category": "演唱會",
+   "id": "94b95de3a18b",
+   "title": "LolliPopi 「甜蜜烘焙聖誕」市集 2026",
+   "category": "市集",
    "start": "2026-12-04",
-   "end": "2026-12-04",
-   "venue": "東九文化中心 (樂館)",
-   "url": "https://www.hksingerchannel.com/",
-   "source": "康文署",
-   "image": "",
+   "end": "2027-01-03",
+   "venue": "卓爾廣場 地下中庭",
+   "url": "https://timable.com/zh/event/LolliPopi-%E7%94%9C%E8%9C%9C%E7%83%98%E7%84%99%E8%81%96%E8%AA%95-%E5%B8%82%E9%9B%86",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_10363b80-1318-4e20-a72c-e631850073ca-384x480.webp",
+   "featured": false
+  },
+  {
+   "id": "3247c7d3e332",
+   "title": "LolliPopi 聖誕小車神樂園 2026 ＠Mikiki",
+   "category": "休閒",
+   "start": "2026-12-04",
+   "end": "2027-01-04",
+   "venue": "Mikiki 地下中庭 A區",
+   "url": "https://timable.com/zh/event/LolliPopi%E8%81%96%E8%AA%95%E5%B0%8F%E8%BB%8A%E7%A5%9E%E6%A8%82%E5%9C%92-Mikiki",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_61cf1892-aec3-4db9-ac3c-8aef5b24ac4e-480x320.webp",
    "featured": false
   },
   {
@@ -1883,18 +1907,6 @@
    "end": "2026-12-12",
    "venue": "東九文化中心 (劇場)",
    "url": "https://cultural.cityline.com/tc/2026/goshkmusicaldreams.html",
-   "source": "康文署",
-   "image": "",
-   "featured": false
-  },
-  {
-   "id": "ca1b94cc6bc4",
-   "title": "《金曲戲寶聚友情》粵劇折子戲",
-   "category": "表演藝術",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "venue": "高山劇場 (劇院)",
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189452",
    "source": "康文署",
    "image": "",
    "featured": false
@@ -1922,7 +1934,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fb96a8dfc093dbc2e60095b677d071d0.jpg",
    "rating": "9.1",
-   "shows": 95,
+   "shows": 126,
    "featured": false
   },
   {
@@ -1935,6 +1947,20 @@
    "url": "https://timable.com/zh/event/%E4%BA%AC%E9%83%BD%E5%8C%A0%E4%BA%BA%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86-%E5%8D%97%E8%B1%90%E7%B4%97%E5%BB%A0",
    "source": "Timable",
    "image": "https://static.timable.com/image_65454de0-4ae0-413b-a107-dae0b1310ab8-480x270.webp",
+   "featured": false
+  },
+  {
+   "id": "35dcd9a2051c",
+   "title": "冷戰離歌",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/74499",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/3070b60637770ad873661cbdb9454294.jpg",
+   "rating": "",
+   "shows": 1,
    "featured": false
   },
   {
@@ -1966,6 +1992,34 @@
    "featured": false
   },
   {
+   "id": "86fcdf05c893",
+   "title": "劇場版 魔法少女小圓〈瓦爾普吉斯的迴天〉",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/71415",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/5d7b0159f8a349f33b29bda9e25e30cf.jpg",
+   "rating": "7",
+   "shows": 2,
+   "featured": false
+  },
+  {
+   "id": "92353f4c9395",
+   "title": "危險人物",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/24179",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/c66f6ee6c8a94d3ff7dd8253eb7eaecd.jpg",
+   "rating": "6.3",
+   "shows": 1,
+   "featured": false
+  },
+  {
    "id": "3c3f541940f5",
    "title": "名偵探柯南 第30號殺人事件",
    "category": "電影",
@@ -1976,7 +2030,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2dbfbd6bfdaf0026036e543b175b00b8.jpg",
    "rating": "",
-   "shows": 7,
+   "shows": 9,
    "featured": false
   },
   {
@@ -1990,7 +2044,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bc32fa1467800bd9fdf024b1d4914521.jpg",
    "rating": "6.6",
-   "shows": 4,
+   "shows": 5,
    "featured": false
   },
   {
@@ -2004,31 +2058,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7d9d2e2b3a3ace8405a90552b0ba4c73.jpg",
    "rating": "7.7",
-   "shows": 39,
-   "featured": false
-  },
-  {
-   "id": "fcca785a0a3d",
-   "title": "唱出我們的時光故事~日與夜",
-   "category": "休閒",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "venue": "大埔文娛中心 (演藝廳)",
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189422",
-   "source": "康文署",
-   "image": "",
-   "featured": false
-  },
-  {
-   "id": "0274ef055121",
-   "title": "唱出我們的時光故事~日與夜",
-   "category": "休閒",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "venue": "大埔文娛中心 (演藝廳)",
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189421",
-   "source": "康文署",
-   "image": "",
+   "shows": 53,
    "featured": false
   },
   {
@@ -2042,7 +2072,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c223fb88c91156412984fa0fbc9cbc4e.jpg",
    "rating": "7.8",
-   "shows": 110,
+   "shows": 119,
+   "featured": false
+  },
+  {
+   "id": "02631c53d816",
+   "title": "回到最愛的一天",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/21269",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/c5786b23d87b1a7b10c4436a8252c8a0.jpg",
+   "rating": "7.9",
+   "shows": 1,
    "featured": false
   },
   {
@@ -2060,6 +2104,34 @@
    "featured": false
   },
   {
+   "id": "35c325394f9c",
+   "title": "奈義町小日子",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/74455",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/e62967420d551befe1e27f81b263c0fa.jpg",
+   "rating": "",
+   "shows": 1,
+   "featured": false
+  },
+  {
+   "id": "dee7be3daf19",
+   "title": "奧德賽",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/70142",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/deabaea17af602310af9633d8dea4615.jpg",
+   "rating": "8.7",
+   "shows": 1,
+   "featured": false
+  },
+  {
    "id": "6552f3bbf469",
    "title": "媽樣年華",
    "category": "電影",
@@ -2070,7 +2142,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bcef17beee3194b660c14ccbe94e6f39.jpg",
    "rating": "8",
-   "shows": 4,
+   "shows": 3,
    "featured": false
   },
   {
@@ -2084,7 +2156,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0985dca7d2158b605b507bb633dccbbd.jpg",
    "rating": "7.2",
-   "shows": 2,
+   "shows": 3,
+   "featured": false
+  },
+  {
+   "id": "f30be052fa71",
+   "title": "實境誘捕",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/73365",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/5bb1c8ab3777cbf4ff5d60fad8b48107.jpg",
+   "rating": "7.5",
+   "shows": 1,
    "featured": false
   },
   {
@@ -2098,7 +2184,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fc865e2c6ec05b0198d0042618396c95.jpg",
    "rating": "",
-   "shows": 40,
+   "shows": 36,
    "featured": false
   },
   {
@@ -2124,19 +2210,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a2c51f96afed72449bf7472559687d0c.jpg",
    "rating": "",
-   "shows": 13,
-   "featured": false
-  },
-  {
-   "id": "dca1373e1192",
-   "title": "愛心傳送粤曲會知音",
-   "category": "表演藝術",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "venue": "屯門大會堂 (文娛廳)",
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189505",
-   "source": "康文署",
-   "image": "",
+   "shows": 15,
    "featured": false
   },
   {
@@ -2150,19 +2224,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/aaac747d528c9f6bfcb4e38f12794042.jpg",
    "rating": "",
-   "shows": 41,
-   "featured": false
-  },
-  {
-   "id": "7548874424da",
-   "title": "慶祝中華人民共和國成立77周年 – 屯門大興及山景分區委員會綜藝晚會",
-   "category": "休閒",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "venue": "屯門大會堂 (演奏廳)",
-   "url": "https://www.lcsd.gov.hk/tc/ticket/index.html",
-   "source": "康文署",
-   "image": "",
+   "shows": 36,
    "featured": false
   },
   {
@@ -2176,7 +2238,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/eb845106f553f8adfdb7442a178bf0ee.jpg",
    "rating": "7.7",
-   "shows": 2,
+   "shows": 1,
    "featured": false
   },
   {
@@ -2190,7 +2252,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/690dabe113ee9a47c26cd022878227d3.jpg",
    "rating": "7.6",
-   "shows": 3,
+   "shows": 2,
    "featured": false
   },
   {
@@ -2204,7 +2266,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bef3c6949db4c888ed547bdddd4b0ca4.jpg",
    "rating": "7.2",
-   "shows": 3,
+   "shows": 2,
    "featured": false
   },
   {
@@ -2218,7 +2280,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/86c72ba1c1b1c582b4336e9a4697e6cb.jpg",
    "rating": "7.4",
-   "shows": 31,
+   "shows": 35,
    "featured": false
   },
   {
@@ -2232,7 +2294,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/817acb7b9f39aa68d68fd159a1831090.jpg",
    "rating": "",
-   "shows": 126,
+   "shows": 149,
    "featured": false
   },
   {
@@ -2260,7 +2322,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/62c62bfca50bd9f65731c724936d0451.jpg",
    "rating": "",
-   "shows": 10,
+   "shows": 5,
+   "featured": false
+  },
+  {
+   "id": "ac129ee26142",
+   "title": "新世紀福音戰士新劇場版：終",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/57029",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/875b0033906096d5feed7a4d4f671f18.jpg",
+   "rating": "8.5",
+   "shows": 1,
    "featured": false
   },
   {
@@ -2274,7 +2350,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/def6f82d3e68d32e886edd3b2d7311c5.jpg",
    "rating": "8.5",
-   "shows": 2,
+   "shows": 6,
    "featured": false
   },
   {
@@ -2288,7 +2364,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7f8d3fc620fffcbad0428947223055e0.jpg",
    "rating": "9",
-   "shows": 17,
+   "shows": 22,
    "featured": false
   },
   {
@@ -2302,7 +2378,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/530c5adb7a1824b0016d3a897247df1a.jpg",
    "rating": "8.3",
-   "shows": 4,
+   "shows": 1,
    "featured": false
   },
   {
@@ -2316,7 +2392,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/26c7bea217dafb87e56834fd0f4d6875.jpg",
    "rating": "7.3",
-   "shows": 6,
+   "shows": 5,
+   "featured": false
+  },
+  {
+   "id": "b8c82773e0e5",
+   "title": "江湖告急",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/10183",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/66c065b2d5a580d1bd059cf0243afbac.jpg",
+   "rating": "6.9",
+   "shows": 1,
    "featured": false
   },
   {
@@ -2330,7 +2420,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/f6cf02d339ec6a52b7a3739c782fc8e6.jpg",
    "rating": "8.6",
-   "shows": 9,
+   "shows": 8,
    "featured": false
   },
   {
@@ -2344,21 +2434,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bd88c6e8873b7ea1c2b375f40de57ee8.jpg",
    "rating": "",
-   "shows": 4,
-   "featured": false
-  },
-  {
-   "id": "6622fc5f266e",
-   "title": "盜火線",
-   "category": "電影",
-   "start": "2026-12-04",
-   "end": "2027-01-03",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/12452",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/d45dcb3fc0cb3efcf8b6503937d8e51b.jpg",
-   "rating": "8.7",
-   "shows": 1,
+   "shows": 2,
    "featured": false
   },
   {
@@ -2372,7 +2448,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/f1ac30d43952a0fe8b594b06025dbdc3.jpg",
    "rating": "10",
-   "shows": 1,
+   "shows": 3,
+   "featured": false
+  },
+  {
+   "id": "d35373b47d15",
+   "title": "神探之痕跡",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/73722",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/025c34aa1995f009b73adf88fecc8257.jpg",
+   "rating": "9",
+   "shows": 11,
    "featured": false
   },
   {
@@ -2386,7 +2476,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2b4d987f63ab238545ea42e86624e5ab.jpg",
    "rating": "8.6",
-   "shows": 21,
+   "shows": 23,
    "featured": false
   },
   {
@@ -2400,7 +2490,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0447ff727ad7a88db717b744f770e574.jpg",
    "rating": "8.2",
-   "shows": 119,
+   "shows": 142,
    "featured": false
   },
   {
@@ -2428,7 +2518,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/05d503547134e6c86512bca511e14e3f.jpg",
    "rating": "7.3",
-   "shows": 24,
+   "shows": 27,
    "featured": false
   },
   {
@@ -2454,19 +2544,35 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a47b4fe30c6ad7c249274c6e26f333fe.jpg",
    "rating": "",
-   "shows": 2,
+   "shows": 6,
    "featured": false
   },
   {
-   "id": "18ad8f41dd23",
-   "title": "芳芳樂耆英之金曲會知音",
-   "category": "表演藝術",
+   "id": "4445c69d3517",
+   "title": "蕭邦︰生命奏鳴曲",
+   "category": "電影",
    "start": "2026-12-04",
-   "end": "2026-12-04",
-   "venue": "北區大會堂 (演奏廳)",
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189570",
-   "source": "康文署",
-   "image": "",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/74421",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/47d0ce09f7676b5e1690746e7e15f937.jpg",
+   "rating": "",
+   "shows": 1,
+   "featured": false
+  },
+  {
+   "id": "0edeec55c667",
+   "title": "藍宇",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/9330",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/1175474152dd74da945ccb3790d9bb41.jpg",
+   "rating": "7.7",
+   "shows": 1,
    "featured": false
   },
   {
@@ -2480,7 +2586,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/4e0555a61b98b974163202534082d55b.jpg",
    "rating": "7.9",
-   "shows": 89,
+   "shows": 81,
    "featured": false
   },
   {
@@ -2494,7 +2600,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/4fea0928cd2c4fbff14609da6d92f52a.jpg",
    "rating": "7",
-   "shows": 4,
+   "shows": 7,
    "featured": false
   },
   {
@@ -2520,7 +2626,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/49c22a53c1072c28d420a027f6ddf86d.jpg",
    "rating": "9.6",
-   "shows": 1,
+   "shows": 5,
    "featured": false
   },
   {
@@ -2534,7 +2640,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/61ba8e1c08dd7d03d2d8070c6092f2f4.jpg",
    "rating": "7",
-   "shows": 3,
+   "shows": 4,
    "featured": false
   },
   {
@@ -2548,7 +2654,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0923391519f69414b5120a2ae29ac565.jpg",
    "rating": "",
-   "shows": 11,
+   "shows": 7,
+   "featured": false
+  },
+  {
+   "id": "9b6f93a91af7",
+   "title": "鐵達尼號",
+   "category": "電影",
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/17457",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/4b61bb9de9af189c726b4877e8e6e794.jpg",
+   "rating": "",
+   "shows": 1,
    "featured": false
   },
   {
@@ -2562,7 +2682,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/486de8c287c261ff67f7f3ddab030f15.jpg",
    "rating": "8.4",
-   "shows": 4,
+   "shows": 2,
    "featured": false
   },
   {
@@ -2576,21 +2696,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7101ce7e4ec6267e86eee36f7a4a1967.jpg",
    "rating": "",
-   "shows": 3,
-   "featured": false
-  },
-  {
-   "id": "f8716008c6f0",
-   "title": "霸王別姬",
-   "category": "電影",
-   "start": "2026-12-04",
-   "end": "2027-01-03",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/13098",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/652517d03d782342c66862d0870eb5d6.jpg",
-   "rating": "8.1",
-   "shows": 1,
+   "shows": 5,
    "featured": false
   },
   {
@@ -2604,7 +2710,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c3743063ed5bf0162aa3e4f80f2c0dee.jpg",
    "rating": "7.5",
-   "shows": 20,
+   "shows": 22,
    "featured": false
   },
   {
@@ -2618,7 +2724,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/29a28fe00fe89fa73e735269aa1593a5.jpg",
    "rating": "6.3",
-   "shows": 97,
+   "shows": 93,
    "featured": false
   },
   {
@@ -2632,7 +2738,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/308eb349c8d5aace60bc30a3076cf2fa.jpg",
    "rating": "7.9",
-   "shows": 140,
+   "shows": 177,
    "featured": false
   },
   {
@@ -2658,7 +2764,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/906dda63f4694c210bcf5534fedff4b4.jpg",
    "rating": "6.6",
-   "shows": 81,
+   "shows": 74,
    "featured": false
   },
   {
@@ -2672,7 +2778,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0bbfd734908d98f2016039ad8926a651.jpg",
    "rating": "8.7",
-   "shows": 3,
+   "shows": 1,
    "featured": false
   },
   {
@@ -2686,7 +2792,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/1409bc1489279bfad39e76145b4d6594.jpg",
    "rating": "",
-   "shows": 133,
+   "shows": 185,
    "featured": false
   },
   {
@@ -2747,6 +2853,18 @@
    "url": "https://timable.com/zh/event/Santa%27s%20%E5%BF%AB%E6%A8%82%E5%A5%BD%E7%89%A9%E5%B8%82%E9%9B%86%202026%20%40%E9%BB%83%E9%87%91%E6%B5%B7%E5%B2%B8%E5%95%86%E5%A0%B4%20x%20LOCOLOCO",
    "source": "Timable",
    "image": "https://static.timable.com/image_f39734fa-9b8d-4200-9b7b-ea0a55114fef-480x480.webp",
+   "featured": false
+  },
+  {
+   "id": "69a7c48f6637",
+   "title": "Steiff \"The Fluffy Christmas Atelier\" 期間限定店",
+   "category": "休閒",
+   "start": "2026-12-05",
+   "end": "2026-12-27",
+   "venue": "ELEMENTS圓方金區",
+   "url": "https://timable.com/zh/event/Steiff-TheFluffyChristmasAtelier-%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E5%BA%97",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_3393db85-e7be-4ee9-b7b5-9f6a6496285f-480x320.webp",
    "featured": false
   },
   {
@@ -3194,18 +3312,6 @@
    "featured": false
   },
   {
-   "id": "f8161d421ec4",
-   "title": "《GIVEN》COSMETIC COLLABORATION 期間限定店",
-   "category": "休閒",
-   "start": "2026-12-06",
-   "end": "2027-01-03",
-   "venue": "INCUBASE Arena (新址)",
-   "url": "https://timable.com/zh/event/GIVEN-COSMETICCOLLABORATION%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E5%BA%97",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_92beed21-b258-4e19-bea7-49db33d272df-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "559352b89bfe",
    "title": "《南北箏韻古今情》— 新聲箏樂三十週年音樂會",
    "category": "表演藝術",
@@ -3574,7 +3680,7 @@
    "venue": "啟德體藝館",
    "url": "https://www.worldtabletennis.com/hongkong",
    "source": "盛事之都",
-   "image": "https://www.brandhk.gov.hk/images/default-source/event-photos/wtt-finals-hong-kong-2026.jpg",
+   "image": "https://cms.brandhk.gov.hk/images/default-source/event-photos/wtt-finals-hong-kong-2026.jpg",
    "featured": true
   },
   {
@@ -3922,7 +4028,7 @@
    "venue": "大館",
    "url": "https://www.taikwun.hk/zh/whats-on/detail/circus-plays-2026/1855",
    "source": "盛事之都",
-   "image": "https://www.brandhk.gov.hk/images/default-source/event-photos/circus-plays-2026.jpg",
+   "image": "https://cms.brandhk.gov.hk/images/default-source/event-photos/circus-plays-2026.jpg",
    "featured": true
   },
   {
@@ -4106,6 +4212,18 @@
    "featured": false
   },
   {
+   "id": "0b571a1f53fa",
+   "title": "李倩同 x 陳智威《很想在大樹下抽一根煙》舞台劇",
+   "category": "休閒",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "venue": "東九文化中心 樂館",
+   "url": "https://timable.com/zh/event/%E6%9D%8E%E5%80%A9%E5%90%8Cx%E9%99%B3%E6%99%BA%E5%A8%81-%E5%BE%88%E6%83%B3%E5%9C%A8%E5%A4%A7%E6%A8%B9%E4%B8%8B%E6%8A%BD%E4%B8%80%E6%A0%B9%E7%85%99-%E8%88%9E%E5%8F%B0%E5%8A%87-%E5%B0%8F%E5%AE%A4%E8%A3%BD%E4%BD%9C",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_1507c1b2-99ed-4ef9-b293-074ffd07293f-480x640.webp",
+   "featured": false
+  },
+  {
    "id": "758bb357830e",
    "title": "蔡楓華情深意切演唱會",
    "category": "演唱會",
@@ -4175,6 +4293,18 @@
    "url": "https://www.hktws.com/",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "2eb49e6357f6",
+   "title": "\"Ho Ho Ho-liday Market\" 聖誕市集 2026",
+   "category": "市集",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "venue": "Soho House Studio Duplex 2 & 3F",
+   "url": "https://timable.com/zh/event/HoHoHo-lidayMarket-%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_6b100f04-2006-43c7-8e82-25bcabf15901-480x694.webp",
    "featured": false
   },
   {
@@ -5747,6 +5877,18 @@
    "url": "https://www.lcsd.gov.hk/tc/ticket/index.html",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "b9ebdb0d13d3",
+   "title": "\"PAWS AT THE PIER\" 人寵聖誕嘉年華 2026",
+   "category": "休閒",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "venue": "啟德郵輪碼頭",
+   "url": "https://timable.com/zh/event/%22PAWS%20AT%20THE%20PIER%22%20%E4%BA%BA%E5%AF%B5%E8%81%96%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF%202026",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_69c3d81b-5590-4a0f-a66a-9e1eaaca9f57-480x360.webp",
    "featured": false
   },
   {
@@ -7394,6 +7536,18 @@
    "featured": false
   },
   {
+   "id": "47e34f06c3a6",
+   "title": "驛動男聲2027",
+   "category": "休閒",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "venue": "牛池灣文娛中心 (劇院)",
+   "url": "https://www.lcsd.gov.hk/tc/ticket/index.html",
+   "source": "康文署",
+   "image": "",
+   "featured": false
+  },
+  {
    "id": "bbfa22bb6acd",
    "title": "《迥音會知音》粵曲演唱會",
    "category": "表演藝術",
@@ -7571,18 +7725,6 @@
    "url": "https://timable.com/zh/event/%E5%8F%88%E5%9A%9F%E9%96%8B-%E6%9C%B1%E5%92%AA%E5%92%AA%E6%85%88%E5%96%84%E6%BC%94%E5%94%B1%E6%9C%83",
    "source": "Timable",
    "image": "https://static.timable.com/image_ea84707d-a65c-4339-970f-31a9285ce58e-480x600.webp",
-   "featured": false
-  },
-  {
-   "id": "deee9abbf361",
-   "title": "「工筆賞心」高美慶教授藏品捐贈展覽",
-   "category": "展覽",
-   "start": "2027-01-08",
-   "end": "2027-04-19",
-   "venue": "香港中文大學 文物館 展廳I",
-   "url": "https://timable.com/zh/event/%E5%B7%A5%E7%AD%86%E8%B3%9E%E5%BF%83-%E9%AB%98%E7%BE%8E%E6%85%B6%E6%95%99%E6%8E%88%E8%97%8F%E5%93%81%E6%8D%90%E8%B4%88%E5%B1%95%E8%A6%BD",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_7d97e970-fc6f-47d5-8a0a-5febf7bb2efb-480x600.webp",
    "featured": false
   },
   {
@@ -8498,6 +8640,18 @@
    "featured": false
   },
   {
+   "id": "145a34e10959",
+   "title": "北區居民同樂日",
+   "category": "休閒",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "venue": "北區大會堂 (演奏廳)",
+   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190622",
+   "source": "康文署",
+   "image": "",
+   "featured": false
+  },
+  {
    "id": "229de21166cb",
    "title": "Gareth.T 湯令山 Coliseum 演唱會 2027",
    "category": "演唱會",
@@ -9266,18 +9420,6 @@
    "featured": false
   },
   {
-   "id": "ee3f68ba7a3f",
-   "title": "Ani-Territory 動漫祭 (AT05)",
-   "category": "休閒",
-   "start": "2027-02-14",
-   "end": "2027-02-14",
-   "venue": "合和酒店 大禮堂",
-   "url": "https://timable.com/zh/event/Ani-Territory%E5%8B%95%E6%BC%AB%E7%A5%AD-AT05-",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_907f45a2-c92d-4c17-ac6b-957318407659-480x853.webp",
-   "featured": false
-  },
-  {
    "id": "2e6341d3d699",
    "title": "香港文化中心場地伙伴計劃：賽馬會齊奏音樂夢計劃： 賽馬會音樂巨匠系列： 指揮大師杜達美： 羅密歐與茱麗葉",
    "category": "體育",
@@ -9345,6 +9487,18 @@
    "end": "2027-02-27",
    "venue": "香港文化中心 (大劇院)",
    "url": "https://www.hk.artsfestival.org/tc/programme/Tristan-and-Yseult?",
+   "source": "康文署",
+   "image": "",
+   "featured": false
+  },
+  {
+   "id": "8f703e120a9a",
+   "title": "屯門大會堂場地伙伴計劃：音樂劇《仙樂飄飄處處聞》",
+   "category": "表演藝術",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "venue": "屯門大會堂 (演奏廳)",
+   "url": "https://www.lcsd.gov.hk/tc/ticket/index.html",
    "source": "康文署",
    "image": "",
    "featured": false
@@ -9458,6 +9612,30 @@
    "featured": false
   },
   {
+   "id": "d9fe642ba5ed",
+   "title": "拉爾夫・范拉特演奏 基夫・謝利特《科隆音樂會》@第55屆香港藝術節",
+   "category": "表演藝術",
+   "start": "2027-03-15",
+   "end": "2027-03-15",
+   "venue": "香港大會堂 音樂廳",
+   "url": "https://timable.com/zh/event/%E7%A7%91%E9%9A%86%E9%9F%B3%E6%A8%82%E6%9C%83-%E9%9F%B3%E6%A8%82%E6%9C%83-%E7%AC%AC55%E5%B1%86%E9%A6%99%E6%B8%AF%E8%97%9D%E8%A1%93%E7%AF%80",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_a3b20e1e-e362-433d-ab11-9b10852dad52-480x270.webp",
+   "featured": false
+  },
+  {
+   "id": "c1efe54e32d3",
+   "title": "第五十五屆香港藝術節：拉爾夫・范拉特 演奏基夫・謝利特《科隆音樂會》",
+   "category": "表演藝術",
+   "start": "2027-03-15",
+   "end": "2027-03-15",
+   "venue": "香港大會堂 (音樂廳)",
+   "url": "https://www.hk.artsfestival.org/tc/programme/Ralph-van-Raat-plays-Keith-Jarretts-The-Koln-Concert",
+   "source": "康文署",
+   "image": "",
+   "featured": false
+  },
+  {
    "id": "62f66beaf2b0",
    "title": "第五十五屆香港藝術節：萊比錫聖多馬合唱團與萊比錫布業大廳樂團 — 巴赫 《聖馬太受難曲》",
    "category": "表演藝術",
@@ -9491,6 +9669,18 @@
    "url": "https://www.hk.artsfestival.org/tc/programme/The-State-Ballet-Company-of-Astana-Opera-Theater-LArlesienne-and-Carmen-by-Roland-Petit?",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "d84467583f8a",
+   "title": "比利時東尼浩斯劇院 x 奧林匹克劇團《海鷗》舞台劇",
+   "category": "休閒",
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "venue": "香港文化中心 劇場",
+   "url": "https://timable.com/zh/event/%E6%AF%94%E5%88%A9%E6%99%82%E6%9D%B1%E5%B0%BC%E6%B5%A9%E6%96%AF%E5%8A%87%E9%99%A2x%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E5%8A%87%E5%9C%98-%E6%B5%B7%E9%B7%97-%E8%88%9E%E5%8F%B0%E5%8A%87",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_1afd8bad-1023-4f2f-b3b7-abaf7269167f-200x300.webp",
    "featured": false
   },
   {
@@ -9575,6 +9765,18 @@
    "url": "https://www.lcsd.gov.hk/tc/ticket/index.html",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "2ffe21c8494e",
+   "title": "風車草劇團《偷偷記得》絮語音樂劇場（重演）",
+   "category": "表演藝術",
+   "start": "2027-04-20",
+   "end": "2027-04-30",
+   "venue": "葵青劇院 演藝廳",
+   "url": "https://timable.com/zh/event/%E9%A2%A8%E8%BB%8A%E8%8D%89%E5%8A%87%E5%9C%98-%E5%81%B7%E5%81%B7%E8%A8%98%E5%BE%97-%E7%B5%AE%E8%AA%9E%E9%9F%B3%E6%A8%82%E5%8A%87%E5%A0%B4-%E9%87%8D%E6%BC%94-",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_4f76c468-a98d-41a4-bc2b-2d733388e9f0-480x635.webp",
    "featured": false
   },
   {
