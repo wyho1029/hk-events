@@ -991,7 +991,7 @@
    "category": "休閒",
    "start": "2026-11-19",
    "end": "2027-01-03",
-   "venue": "尖沙咀海港城海運大廈三階 LCX",
+   "venue": "海港城 海運大廈 三階 LCX",
    "url": "https://timable.com/zh/event/Pingu-xLCX-NOOTNOOT%E8%81%96%E8%AA%95%E5%86%B0FUN%E5%B0%8F%E9%8E%AE-",
    "source": "Timable",
    "image": "https://static.timable.com/image_348b6a5e-87fc-4663-bfbb-4a9f7b745548-480x480.webp",
@@ -2018,7 +2018,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fb96a8dfc093dbc2e60095b677d071d0.jpg",
    "rating": "7.1",
-   "shows": 110,
+   "shows": 98,
    "featured": false
   },
   {
@@ -2036,20 +2036,6 @@
    "featured": false
   },
   {
-   "id": "fb3fa7849195",
-   "title": "劇場版 BanG Dream! Ave Mujica prima aurora",
-   "category": "電影",
-   "start": "2026-12-07",
-   "end": "2027-01-06",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/73980",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/e7b06f970e6a34335365d8bba572089b.jpg",
-   "rating": "",
-   "shows": 1,
-   "featured": false
-  },
-  {
    "id": "a6f48ad7f736",
    "title": "劇場版 來自深淵：覺醒的神秘",
    "category": "電影",
@@ -2060,7 +2046,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a805d606ee6243f5d73422e33186470a.jpg",
    "rating": "",
-   "shows": 18,
+   "shows": 14,
    "featured": false
   },
   {
@@ -2074,7 +2060,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2dbfbd6bfdaf0026036e543b175b00b8.jpg",
    "rating": "",
-   "shows": 10,
+   "shows": 7,
    "featured": false
   },
   {
@@ -2088,7 +2074,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bc32fa1467800bd9fdf024b1d4914521.jpg",
    "rating": "6.6",
-   "shows": 4,
+   "shows": 3,
    "featured": false
   },
   {
@@ -2102,7 +2088,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7d9d2e2b3a3ace8405a90552b0ba4c73.jpg",
    "rating": "7.7",
-   "shows": 38,
+   "shows": 31,
    "featured": false
   },
   {
@@ -2116,7 +2102,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c223fb88c91156412984fa0fbc9cbc4e.jpg",
    "rating": "7.8",
-   "shows": 106,
+   "shows": 97,
    "featured": false
   },
   {
@@ -2144,7 +2130,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/dbbca93b5bc659e704617aef0471844d.jpg",
    "rating": "7.5",
-   "shows": 50,
+   "shows": 40,
    "featured": false
   },
   {
@@ -2198,7 +2184,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fc865e2c6ec05b0198d0042618396c95.jpg",
    "rating": "",
-   "shows": 38,
+   "shows": 32,
    "featured": false
   },
   {
@@ -2212,7 +2198,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a2c51f96afed72449bf7472559687d0c.jpg",
    "rating": "",
-   "shows": 11,
+   "shows": 10,
    "featured": false
   },
   {
@@ -2226,7 +2212,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/aaac747d528c9f6bfcb4e38f12794042.jpg",
    "rating": "",
-   "shows": 33,
+   "shows": 31,
    "featured": false
   },
   {
@@ -2282,7 +2268,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/86c72ba1c1b1c582b4336e9a4697e6cb.jpg",
    "rating": "7.4",
-   "shows": 31,
+   "shows": 28,
    "featured": false
   },
   {
@@ -2308,7 +2294,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/817acb7b9f39aa68d68fd159a1831090.jpg",
    "rating": "",
-   "shows": 121,
+   "shows": 104,
    "featured": false
   },
   {
@@ -2322,20 +2308,6 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/62c62bfca50bd9f65731c724936d0451.jpg",
    "rating": "",
-   "shows": 1,
-   "featured": false
-  },
-  {
-   "id": "ac129ee26142",
-   "title": "新世紀福音戰士新劇場版：終",
-   "category": "電影",
-   "start": "2026-12-07",
-   "end": "2027-01-06",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/57029",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/875b0033906096d5feed7a4d4f671f18.jpg",
-   "rating": "8.5",
    "shows": 1,
    "featured": false
   },
@@ -2364,7 +2336,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7f8d3fc620fffcbad0428947223055e0.jpg",
    "rating": "9",
-   "shows": 19,
+   "shows": 12,
    "featured": false
   },
   {
@@ -2406,7 +2378,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/f6cf02d339ec6a52b7a3739c782fc8e6.jpg",
    "rating": "8.6",
-   "shows": 5,
+   "shows": 4,
    "featured": false
   },
   {
@@ -2432,7 +2404,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bd88c6e8873b7ea1c2b375f40de57ee8.jpg",
    "rating": "",
-   "shows": 4,
+   "shows": 3,
    "featured": false
   },
   {
@@ -2474,7 +2446,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2b4d987f63ab238545ea42e86624e5ab.jpg",
    "rating": "8.6",
-   "shows": 21,
+   "shows": 18,
    "featured": false
   },
   {
@@ -2488,7 +2460,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0447ff727ad7a88db717b744f770e574.jpg",
    "rating": "8.2",
-   "shows": 120,
+   "shows": 106,
    "featured": false
   },
   {
@@ -2540,7 +2512,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a47b4fe30c6ad7c249274c6e26f333fe.jpg",
    "rating": "",
-   "shows": 3,
+   "shows": 2,
    "featured": false
   },
   {
@@ -2580,7 +2552,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/4e0555a61b98b974163202534082d55b.jpg",
    "rating": "7.9",
-   "shows": 88,
+   "shows": 75,
    "featured": false
   },
   {
@@ -2594,7 +2566,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/4fea0928cd2c4fbff14609da6d92f52a.jpg",
    "rating": "7",
-   "shows": 8,
+   "shows": 5,
    "featured": false
   },
   {
@@ -2662,7 +2634,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/7101ce7e4ec6267e86eee36f7a4a1967.jpg",
    "rating": "",
-   "shows": 8,
+   "shows": 7,
    "featured": false
   },
   {
@@ -2676,7 +2648,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c3743063ed5bf0162aa3e4f80f2c0dee.jpg",
    "rating": "7.5",
-   "shows": 25,
+   "shows": 20,
    "featured": false
   },
   {
@@ -2690,7 +2662,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/29a28fe00fe89fa73e735269aa1593a5.jpg",
    "rating": "6.3",
-   "shows": 85,
+   "shows": 72,
    "featured": false
   },
   {
@@ -2704,7 +2676,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/308eb349c8d5aace60bc30a3076cf2fa.jpg",
    "rating": "8.4",
-   "shows": 132,
+   "shows": 113,
    "featured": false
   },
   {
@@ -2718,7 +2690,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/906dda63f4694c210bcf5534fedff4b4.jpg",
    "rating": "6.6",
-   "shows": 74,
+   "shows": 68,
    "featured": false
   },
   {
@@ -2732,7 +2704,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/1409bc1489279bfad39e76145b4d6594.jpg",
    "rating": "",
-   "shows": 113,
+   "shows": 92,
    "featured": false
   },
   {
@@ -2913,18 +2885,6 @@
    "url": "https://www.lcsd.gov.hk/tc/ticket/index.html",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "821fadf3979f",
-   "title": "Olivier Cong \"Fog Series\" 聲音及視覺裝置展覽",
-   "category": "展覽",
-   "start": "2026-12-10",
-   "end": "2027-01-03",
-   "venue": "The Corner Shop",
-   "url": "https://timable.com/zh/event/OlivierCong-FogSeries-%E8%81%B2%E9%9F%B3%E5%8F%8A%E8%A6%96%E8%A6%BA%E8%A3%9D%E7%BD%AE%E5%B1%95%E8%A6%BD",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_03b88d2b-bf62-497f-afda-f01c5157f25f-480x330.webp",
    "featured": false
   },
   {
@@ -3288,18 +3248,6 @@
    "featured": false
   },
   {
-   "id": "0e79c26a0463",
-   "title": "Hong Kong Welsh Male Voice Choir \"MIC Christmas Concert\" 巡迴演唱會 2026 香港站",
-   "category": "演唱會",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "venue": "The Sanctuary, Wesleyan House",
-   "url": "https://timable.com/zh/event/HongKongWelshMaleVoiceChoir-MICChristmasConcert-%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832026%E9%A6%99%E6%B8%AF%E7%AB%99",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_b236ebcc-0457-4d73-a429-ae709d7a9e71-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "59da19deffb4",
    "title": "Stanley Wong 鋼琴演奏會：虛構的擁抱 — 遺憾五線譜 x 潛意識解構下的命運藍圖",
    "category": "表演藝術",
@@ -3345,6 +3293,18 @@
    "url": "https://timable.com/zh/event/%E3%80%8C%E6%98%9F%E5%85%89%E5%B8%82%E9%9B%86%E3%80%8D%40%E6%9D%B1%E8%92%B2",
    "source": "Timable",
    "image": "https://static.timable.com/image_f6182ae9-d24e-4555-a7cc-99235b89a0a4-480x480.webp",
+   "featured": false
+  },
+  {
+   "id": "fbedd03c81d5",
+   "title": "「水墨感官之旅」@大華銀行水墨藝術節2026",
+   "category": "休閒",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "venue": "西九文化區 藝術展亭",
+   "url": "https://timable.com/zh/event/%E6%B0%B4%E5%A2%A8%E6%84%9F%E5%AE%98%E4%B9%8B%E6%97%85--%E5%A4%A7%E8%8F%AF%E9%8A%80%E8%A1%8C%E6%B0%B4%E5%A2%A8%E8%97%9D%E8%A1%93%E7%AF%802026",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_fcbcfce9-16c3-485d-9eef-17d72f2f1dcd-480x252.webp",
    "featured": false
   },
   {
@@ -3437,7 +3397,7 @@
    "category": "表演藝術",
    "start": "2026-12-12",
    "end": "2027-02-20",
-   "venue": "Lyric Theatre, The Hong Kong Academy for Performing Arts",
+   "venue": "香港演藝學院 歌劇院",
    "url": "https://timable.com/zh/event/%E9%99%B3%E5%A5%95%E8%BF%85-%E6%96%B0%E5%89%B5%E8%88%89-%E9%80%A3%E9%96%8B26%E5%A0%B4%E4%B8%8D%E9%81%8E%E5%94%94%E4%BF%82%E6%BC%94%E5%94%B1%E6%9C%83-",
    "source": "Timable",
    "image": "https://static.timable.com/image_f923dd9a-ace1-473f-b36f-ebaf54b80ad6-480x640.webp",
@@ -3996,18 +3956,6 @@
    "featured": false
   },
   {
-   "id": "97af1e93342e",
-   "title": "欽米尼亞尼卓夫 x 荷馬·李《睡美人》音樂會",
-   "category": "表演藝術",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "venue": "香港文化中心 音樂廳",
-   "url": "https://timable.com/zh/event/MaximEmelyanychevx%E8%8D%B7%E9%A6%AC-%E6%9D%8E-%E7%9D%A1%E7%BE%8E%E4%BA%BA-%E9%9F%B3%E6%A8%82%E6%9C%83",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_70cfdde4-a226-4e34-8aad-744b5150fcfd-480x853.webp",
-   "featured": false
-  },
-  {
    "id": "81f7f3e3a6bf",
    "title": "琴鍵上的神話：梅德納的無言史詩",
    "category": "表演藝術",
@@ -4145,7 +4093,7 @@
    "category": "市集",
    "start": "2026-12-18",
    "end": "2026-12-27",
-   "venue": "Stanley Plaza",
+   "venue": "赤柱廣場",
    "url": "https://timable.com/zh/event/%E6%B5%B7%E6%BF%B1%E7%AF%80%E6%8B%8D%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%862026-%E8%B5%A4%E6%9F%B1%E5%BB%A3%E5%A0%B4",
    "source": "Timable",
    "image": "https://static.timable.com/image_b17da931-a01f-42b8-85d0-5ed4ce1d8fd4-480x641.webp",
@@ -8376,18 +8324,6 @@
    "featured": false
   },
   {
-   "id": "1e736a59897f",
-   "title": "Lise Vandersmissen \"Home on Water\" 從早期巴羅克到為三排弦豎琴而寫的創作音樂會",
-   "category": "表演藝術",
-   "start": "2027-01-28",
-   "end": "2027-01-28",
-   "venue": "上環文娛中心 演講廳",
-   "url": "https://timable.com/zh/event/LiseVandersmissen-HomeonWater-%E5%BE%9E%E6%97%A9%E6%9C%9F%E5%B7%B4%E7%BE%85%E5%85%8B%E5%88%B0%E7%82%BA%E4%B8%89%E6%8E%92%E5%BC%A6%E8%B1%8E%E7%90%B4%E8%80%8C%E5%AF%AB%E7%9A%84%E5%89%B5%E4%BD%9C%E9%9F%B3%E6%A8%82%E6%9C%83",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_2965a833-846d-48b2-abc7-d52d822c41f1-480x680.webp",
-   "featured": false
-  },
-  {
    "id": "0aa53c387507",
    "title": "好歌Good騷",
    "category": "休閒",
@@ -8412,6 +8348,18 @@
    "featured": false
   },
   {
+   "id": "aff542fc696d",
+   "title": "kanekoayano 亞洲巡迴演唱會 2027 香港站",
+   "category": "演唱會",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "venue": "西九文化區 自由空間 留白 Livehouse",
+   "url": "https://timable.com/zh/event/kanekoayano%E4%BA%9E%E6%B4%B2%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_98a7b62a-de2e-46d5-839f-2443f56483fa-480x636.webp",
+   "featured": false
+  },
+  {
    "id": "1ad2c45157f1",
    "title": "「再遇灣區．精品巡禮」系列：深圳歌劇舞劇院—舞劇《詠春》",
    "category": "表演藝術",
@@ -8421,18 +8369,6 @@
    "url": "https://www.ekcc.hk/zh-hk/events/2027/dance-drama-wing-chun.html",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "8b9dfc24cf5d",
-   "title": "常宏基 x 王沅琳《詠春》舞蹈",
-   "category": "表演藝術",
-   "start": "2027-01-29",
-   "end": "2027-01-31",
-   "venue": "東九文化中心 劇院",
-   "url": "https://timable.com/zh/event/%E5%B8%B8%E5%AE%8F%E5%9F%BAx%E7%8E%8B%E6%B2%85%E7%90%B3-%E8%A9%A0%E6%98%A5-%E8%88%9E%E8%B9%88",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_da20f4ac-45c0-4940-85a1-96bc57686197-480x273.webp",
    "featured": false
   },
   {
@@ -8772,6 +8708,18 @@
    "featured": false
   },
   {
+   "id": "1b584bdd63e9",
+   "title": "超ときめき♡宣傳部 \"TOKISEN ASIA TOUR\" 亞洲巡迴演唱會 2027 香港站",
+   "category": "演唱會",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "venue": "TIDES",
+   "url": "https://timable.com/zh/event/%E8%B6%85-----%E5%AE%A3%E5%82%B3%E9%83%A8-TOKISENASIATOUR-%E4%BA%9E%E6%B4%B2%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_a98aeeed-fc5b-48b1-92df-7aa0c901b5b6-480x640.webp",
+   "featured": false
+  },
+  {
    "id": "8f703e120a9a",
    "title": "屯門大會堂場地伙伴計劃：音樂劇《仙樂飄飄處處聞》",
    "category": "表演藝術",
@@ -8940,6 +8888,18 @@
    "featured": false
   },
   {
+   "id": "d684125a4247",
+   "title": "ComplexCon Hong Kong 2027",
+   "category": "休閒",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "venue": "亞洲國際博覽館",
+   "url": "https://timable.com/zh/event/ComplexConHongKong2027",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_d415dec1-a551-4808-bc9b-3a3f8ecbb14c-480x640.webp",
+   "featured": false
+  },
+  {
    "id": "15ae86da1e1a",
    "title": "第五十五屆香港藝術節：中國工商銀行（亞洲）贊助香港藝術節閉幕演出：阿斯塔納國家歌劇院芭蕾舞團《斯巴達卡斯》",
    "category": "表演藝術",
@@ -8976,18 +8936,6 @@
    "featured": false
   },
   {
-   "id": "8d787b08a4c5",
-   "title": "《回音》音樂會 @第55屆香港藝術節",
-   "category": "表演藝術",
-   "start": "2027-03-21",
-   "end": "2027-03-21",
-   "venue": "香港演藝學院 香港賽馬會演藝劇院",
-   "url": "https://timable.com/zh/event/%E5%9B%9E%E9%9F%B3-%E9%9F%B3%E6%A8%82%E6%9C%83-%E7%AC%AC55%E5%B1%86%E9%A6%99%E6%B8%AF%E8%97%9D%E8%A1%93%E7%AF%80",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_0926f028-00a4-4ca9-89d7-fcffd0e32bc8-480x270.webp",
-   "featured": false
-  },
-  {
    "id": "30714052a9c1",
    "title": "香港文化中心場地伙伴計劃：太古音樂大師系列：貝托祺的佛漢威廉士四",
    "category": "休閒",
@@ -8997,6 +8945,18 @@
    "url": "https://www.hkphil.org/tc/concert/swire-maestro-series-tarmo-peltokoski-conducts-vaughan-williams-4",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "93a91a6af791",
+   "title": "達哥 x Yesports \"Street Fighter 6 Run Hong Kong: Run to The K.O.\" 路跑及嘉年華",
+   "category": "體育",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "venue": "西沙 GO PARK Sports",
+   "url": "https://timable.com/zh/event/%E9%81%94%E5%93%A5xYesports-StreetFighter6RunHongKong-RuntoTheK-O--%E8%B7%AF%E8%B7%91%E5%8F%8A%E5%98%89%E5%B9%B4%E8%8F%AF",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_fe1584e5-0ec8-433f-87d6-a537ca2f3b89-480x600.webp",
    "featured": false
   },
   {
@@ -9045,6 +9005,18 @@
    "url": "https://timable.com/zh/event/JustinBieber-THEERAS-%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
    "source": "Timable",
    "image": "https://static.timable.com/image_c6909882-eed8-4b89-bc6a-cba36edaf281-480x480.webp",
+   "featured": false
+  },
+  {
+   "id": "84fc5de9a033",
+   "title": "Clockenflap 2027",
+   "category": "休閒",
+   "start": "2027-12-03",
+   "end": "2027-12-05",
+   "venue": "中環海濱活動空間",
+   "url": "https://timable.com/zh/event/Clockenflap2027",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_32436d39-e47f-407d-997e-6d7cd1e5e714-480x593.webp",
    "featured": false
   }
  ]
