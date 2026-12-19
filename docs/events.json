@@ -2354,18 +2354,6 @@
    "featured": false
   },
   {
-   "id": "0539246af153",
-   "title": "\"Music & Wine Night Edition III: Jingle Bell Rock and Roll Night\" 2026",
-   "category": "休閒",
-   "start": "2026-12-18",
-   "end": "2026-12-19",
-   "venue": "Running Out of Space",
-   "url": "https://timable.com/zh/event/Music-WineNightEditionIII--JingleBellRockandRollNight-2026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_ae6633bc-92d2-4020-a481-340d2c576bbb-480x640.webp",
-   "featured": false
-  },
-  {
    "id": "947801a33186",
    "title": "\"ZA Bank Central Winter Star Bazaar\" 冬日中環海濱聖誕市集 2026",
    "category": "市集",
@@ -2630,18 +2618,6 @@
    "featured": false
   },
   {
-   "id": "7b23e5344b3f",
-   "title": "Nextage 無規制Live vol.9 \"Christmas SP\" 演唱會 2026",
-   "category": "演唱會",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "茶豆 Chamame Live House",
-   "url": "https://timable.com/zh/event/Nextage%E7%84%A1%E8%A6%8F%E5%88%B6Livevol-9-ChristmasSP-%E6%BC%94%E5%94%B1%E6%9C%832026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_181a7c35-7465-4541-a164-cc2390e7836f-480x480.webp",
-   "featured": false
-  },
-  {
    "id": "bf1b45d5090d",
    "title": "Parkland Music \"Christmas Show\" 2026",
    "category": "休閒",
@@ -2687,30 +2663,6 @@
    "url": "https://timable.com/zh/event/VMart%E8%81%96%E8%AA%95%E7%B6%AD%E5%9C%92%E5%B8%82%E9%9B%862026",
    "source": "Timable",
    "image": "https://static.timable.com/image_8693cafc-1e32-4066-8290-1de85c9fe0f2-480x600.webp",
-   "featured": false
-  },
-  {
-   "id": "30e63c4cca4f",
-   "title": "WYK Old Boys' Music Association \"Songs of Peace - The Christmas Concert 2026\" 聖誕音樂會",
-   "category": "表演藝術",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "九龍華仁書院 禮堂",
-   "url": "https://timable.com/zh/event/WYKOldBoys-MusicAssociation-SongsofPeace-TheChristmasConcert2026-%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832026%E9%A6%99%E6%B8%AF%E7%AB%99",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_82718023-20d3-4775-8a6e-764ede8a6f62-480x678.webp",
-   "featured": false
-  },
-  {
-   "id": "64271963001a",
-   "title": "chancharlie x Justin Leung \"Il dolce far niente\" 音樂會 2026",
-   "category": "表演藝術",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "Liberty Coffee & Wine",
-   "url": "https://timable.com/zh/event/chancharliexJustinLeung-Ildolcefarniente-%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832026%E9%A6%99%E6%B8%AF%E7%AB%99",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_6142291b-1a93-4c94-bd8b-06d4e7c977f6-480x593.webp",
    "featured": false
   },
   {
@@ -2880,7 +2832,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fb96a8dfc093dbc2e60095b677d071d0.jpg",
    "rating": "7.1",
-   "shows": 6,
+   "shows": 12,
    "featured": false
   },
   {
@@ -2958,21 +2910,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/907e89434af6654e19ae087725ab317e.jpg",
    "rating": "7.7",
-   "shows": 19,
-   "featured": false
-  },
-  {
-   "id": "a855f1f13aee",
-   "title": "功夫女足",
-   "category": "電影",
-   "start": "2026-12-19",
-   "end": "2027-01-18",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/72420",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/d566a2899c20c4e6041d0f53b84dfcad.jpg",
-   "rating": "5.8",
-   "shows": 1,
+   "shows": 27,
    "featured": false
   },
   {
@@ -2986,7 +2924,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c223fb88c91156412984fa0fbc9cbc4e.jpg",
    "rating": "7.8",
-   "shows": 18,
+   "shows": 16,
    "featured": false
   },
   {
@@ -3026,7 +2964,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/3733ac9714b05e8a9dd42b255d642a54.jpg",
    "rating": "",
-   "shows": 8,
+   "shows": 7,
    "featured": false
   },
   {
@@ -3040,7 +2978,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/e62967420d551befe1e27f81b263c0fa.jpg",
    "rating": "",
-   "shows": 6,
+   "shows": 5,
+   "featured": false
+  },
+  {
+   "id": "31d7042bee00",
+   "title": "她和他的戀愛花期",
+   "category": "電影",
+   "start": "2026-12-19",
+   "end": "2027-01-18",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/52693",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/4b01cafd637fa8a720d9fca2e1a2ad98.jpg",
+   "rating": "8.4",
+   "shows": 1,
    "featured": false
   },
   {
@@ -3080,7 +3032,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fc865e2c6ec05b0198d0042618396c95.jpg",
    "rating": "",
-   "shows": 3,
+   "shows": 2,
    "featured": false
   },
   {
@@ -3094,7 +3046,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/f71d429714bf5e9cbd0dd716a34c05a8.jpg",
    "rating": "7.1",
-   "shows": 747,
+   "shows": 1010,
    "featured": false
   },
   {
@@ -3108,7 +3060,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bbba79dae7c19661060b9b2a5019691d.jpg",
    "rating": "",
-   "shows": 2,
+   "shows": 1,
    "featured": false
   },
   {
@@ -3122,7 +3074,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/aaac747d528c9f6bfcb4e38f12794042.jpg",
    "rating": "",
-   "shows": 3,
+   "shows": 5,
    "featured": false
   },
   {
@@ -3140,6 +3092,20 @@
    "featured": false
   },
   {
+   "id": "5503c9820103",
+   "title": "我們不是什麼",
+   "category": "電影",
+   "start": "2026-12-19",
+   "end": "2027-01-18",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/70205",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/690dabe113ee9a47c26cd022878227d3.jpg",
+   "rating": "7.6",
+   "shows": 2,
+   "featured": false
+  },
+  {
    "id": "9f5cc5c33d98",
    "title": "我阿爹想旅行",
    "category": "電影",
@@ -3150,7 +3116,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/86c72ba1c1b1c582b4336e9a4697e6cb.jpg",
    "rating": "7.4",
-   "shows": 5,
+   "shows": 7,
    "featured": false
   },
   {
@@ -3176,7 +3142,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/817acb7b9f39aa68d68fd159a1831090.jpg",
    "rating": "",
-   "shows": 5,
+   "shows": 6,
    "featured": false
   },
   {
@@ -3216,6 +3182,20 @@
    "featured": false
   },
   {
+   "id": "b8c82773e0e5",
+   "title": "江湖告急",
+   "category": "電影",
+   "start": "2026-12-19",
+   "end": "2027-01-18",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/10183",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/66c065b2d5a580d1bd059cf0243afbac.jpg",
+   "rating": "6.9",
+   "shows": 1,
+   "featured": false
+  },
+  {
    "id": "b68569efa8ca",
    "title": "沙丘瀚戰：第三章",
    "category": "電影",
@@ -3226,7 +3206,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/264bf78a72862d9250b61dd451f01035.jpg",
    "rating": "7.8",
-   "shows": 179,
+   "shows": 229,
    "featured": false
   },
   {
@@ -3254,7 +3234,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bc28aec075d7e059644ad949d2c165bd.jpg",
    "rating": "8.6",
-   "shows": 3,
+   "shows": 6,
    "featured": false
   },
   {
@@ -3268,7 +3248,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/f1ac30d43952a0fe8b594b06025dbdc3.jpg",
    "rating": "10",
-   "shows": 2,
+   "shows": 1,
    "featured": false
   },
   {
@@ -3282,7 +3262,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2b4d987f63ab238545ea42e86624e5ab.jpg",
    "rating": "8.6",
-   "shows": 6,
+   "shows": 5,
    "featured": false
   },
   {
@@ -3296,7 +3276,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0447ff727ad7a88db717b744f770e574.jpg",
    "rating": "8.2",
-   "shows": 12,
+   "shows": 17,
    "featured": false
   },
   {
@@ -3324,6 +3304,20 @@
    "featured": false
   },
   {
+   "id": "6da2dc8f4f33",
+   "title": "紙盒藏迷",
+   "category": "電影",
+   "start": "2026-12-19",
+   "end": "2027-01-18",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/74662",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/765bdabc4864918d8556a028722bf67b.jpg",
+   "rating": "",
+   "shows": 1,
+   "featured": false
+  },
+  {
    "id": "51f2d7318814",
    "title": "羅啟豪 x 余逸暳 \"CANTO-mas on the Beach\" 廣東歌聖誕沙灘歷奇",
    "category": "休閒",
@@ -3333,20 +3327,6 @@
    "url": "https://timable.com/zh/event/%E7%BE%85%E5%95%9F%E8%B1%AAx%E4%BD%99%E9%80%B8%E6%9A%B3-CANTO-masontheBeach-%E5%BB%A3%E6%9D%B1%E6%AD%8C%E8%81%96%E8%AA%95%E6%B2%99%E7%81%98%E6%AD%B7%E5%A5%87",
    "source": "Timable",
    "image": "https://static.timable.com/image_f7cf8026-b248-45ad-a046-9af45b77b002-480x600.webp",
-   "featured": false
-  },
-  {
-   "id": "53f9bfc2b21d",
-   "title": "羅摩衍那：傳奇崛起",
-   "category": "電影",
-   "start": "2026-12-19",
-   "end": "2027-01-18",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/73866",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/05d503547134e6c86512bca511e14e3f.jpg",
-   "rating": "7.3",
-   "shows": 1,
    "featured": false
   },
   {
@@ -3398,17 +3378,31 @@
    "featured": false
   },
   {
-   "id": "e482d577090b",
-   "title": "蚣心計",
+   "id": "160f671fcebe",
+   "title": "衰鬼聖誕頌",
    "category": "電影",
    "start": "2026-12-19",
    "end": "2027-01-18",
    "venue": "",
-   "url": "https://wmoov.com/movie/details/74412",
+   "url": "https://wmoov.com/movie/details/72804",
    "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/4e0555a61b98b974163202534082d55b.jpg",
-   "rating": "7.7",
+   "image": "https://wmoov.com/assets/poster/4fea0928cd2c4fbff14609da6d92f52a.jpg",
+   "rating": "7",
    "shows": 1,
+   "featured": false
+  },
+  {
+   "id": "a038b21d1090",
+   "title": "超級無敵羊咩咩大電影之怪獸農場",
+   "category": "電影",
+   "start": "2026-12-19",
+   "end": "2027-01-18",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/72669",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/49c22a53c1072c28d420a027f6ddf86d.jpg",
+   "rating": "9.6",
+   "shows": 2,
    "featured": false
   },
   {
@@ -3438,18 +3432,6 @@
    "featured": false
   },
   {
-   "id": "30b2c1978091",
-   "title": "陳婉榆《JAZZ X COMEDY焦頭爛額年終派對》音樂棟篤笑演出",
-   "category": "休閒",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "新蒲崗區",
-   "url": "https://timable.com/zh/event/%E9%99%B3%E5%A9%89%E6%A6%86-JAZZXCOMEDY-%E7%84%A6%E9%A0%AD%E7%88%9B%E9%A1%8D%E5%B9%B4%E7%B5%82%E6%B4%BE%E5%B0%8D%E9%9F%B3%E6%A8%82%E6%A3%9F%E7%AF%A4%E7%AC%91%E6%BC%94%E5%87%BA",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_7e7ae412-ef2d-4c1e-a57a-87f297460388-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "89b64fa348c6",
    "title": "電影 名偵探光之美少女電影！不可思議庭園與2人的秘密",
    "category": "電影",
@@ -3464,6 +3446,20 @@
    "featured": false
   },
   {
+   "id": "f8716008c6f0",
+   "title": "霸王別姬",
+   "category": "電影",
+   "start": "2026-12-19",
+   "end": "2027-01-18",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/13098",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/652517d03d782342c66862d0870eb5d6.jpg",
+   "rating": "8.1",
+   "shows": 1,
+   "featured": false
+  },
+  {
    "id": "783f01de9cea",
    "title": "青春豬頭少年不會夢到親愛好朋友",
    "category": "電影",
@@ -3474,7 +3470,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c3743063ed5bf0162aa3e4f80f2c0dee.jpg",
    "rating": "7.5",
-   "shows": 1,
+   "shows": 5,
    "featured": false
   },
   {
@@ -3488,7 +3484,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/29a28fe00fe89fa73e735269aa1593a5.jpg",
    "rating": "6.3",
-   "shows": 7,
+   "shows": 5,
+   "featured": false
+  },
+  {
+   "id": "4af7096a6ee2",
+   "title": "飢餓遊戲前傳：黎明反擊",
+   "category": "電影",
+   "start": "2026-12-19",
+   "end": "2027-01-18",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/73295",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/308eb349c8d5aace60bc30a3076cf2fa.jpg",
+   "rating": "8.4",
+   "shows": 1,
    "featured": false
   },
   {
@@ -3514,7 +3524,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/906dda63f4694c210bcf5534fedff4b4.jpg",
    "rating": "6.6",
-   "shows": 1,
+   "shows": 4,
    "featured": false
   },
   {
@@ -3528,7 +3538,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/1409bc1489279bfad39e76145b4d6594.jpg",
    "rating": "7",
-   "shows": 20,
+   "shows": 21,
    "featured": false
   },
   {
@@ -3541,18 +3551,6 @@
    "url": "https://timable.com/zh/event/%E9%BB%83%E5%9F%94%E5%A4%A9%E5%9C%B0%E9%90%B5%E9%81%93%E6%98%9F%E9%81%8A-LePetitPrinceXZuandPi",
    "source": "Timable",
    "image": "https://static.timable.com/image_b6ff4a57-d3d8-4024-bd81-2f4726bf88eb-480x320.webp",
-   "featured": false
-  },
-  {
-   "id": "37bef59e699f",
-   "title": "黃淑蔓 x DJ Delta T「冬日啡常甜音樂祭」 2026",
-   "category": "休閒",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "wwwtc mall L5 維港空中花園",
-   "url": "https://timable.com/zh/event/%E5%86%AC%E6%97%A5%E5%85%89%E5%BD%B1%E4%BA%A4%E9%9F%BF%E6%9B%B2-%E8%81%96%E8%AA%95%E6%89%93%E5%8D%A1%E8%A3%9D%E7%BD%AE2026-wwwtcmall",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_9aef9629-8be0-4038-bbce-5955daadd426-480x270.webp",
    "featured": false
   },
   {
