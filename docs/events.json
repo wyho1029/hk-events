@@ -2522,30 +2522,6 @@
    "featured": false
   },
   {
-   "id": "3ad8aee69c11",
-   "title": "DP Studio \"Christmas Edition: Jazz Jam Session\" 音樂演出",
-   "category": "休閒",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "venue": "DP Studio Stage",
-   "url": "https://timable.com/zh/event/DPStudio-ChristmasEdition-JazzJamSession-%E9%9F%B3%E6%A8%82%E6%BC%94%E5%87%BA",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_60ffc492-e01c-457e-b4fe-871d9faf46e1-300x424.webp",
-   "featured": false
-  },
-  {
-   "id": "872c59f9d8c4",
-   "title": "Paulo Brito Trio《節日即興》演唱會 2026",
-   "category": "演唱會",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "venue": "藝穗會 奶庫",
-   "url": "https://timable.com/zh/event/PauloBritoTrio-%E7%AF%80%E6%97%A5%E5%8D%B3%E8%88%88-%E6%BC%94%E5%94%B1%E6%9C%832026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_6c33ec94-8a79-4ef0-a71a-b4af2443f91d-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "98e4271b624d",
    "title": "《A Mythology of Measurement》",
    "category": "休閒",
@@ -2592,7 +2568,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fb96a8dfc093dbc2e60095b677d071d0.jpg",
    "rating": "7.1",
-   "shows": 27,
+   "shows": 29,
    "featured": false
   },
   {
@@ -2606,7 +2582,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a805d606ee6243f5d73422e33186470a.jpg",
    "rating": "",
-   "shows": 1,
+   "shows": 3,
    "featured": false
   },
   {
@@ -2620,7 +2596,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/907e89434af6654e19ae087725ab317e.jpg",
    "rating": "7.7",
-   "shows": 21,
+   "shows": 24,
+   "featured": false
+  },
+  {
+   "id": "3c3f541940f5",
+   "title": "名偵探柯南 第30號殺人事件",
+   "category": "電影",
+   "start": "2026-12-22",
+   "end": "2027-01-21",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/73659",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/2dbfbd6bfdaf0026036e543b175b00b8.jpg",
+   "rating": "",
+   "shows": 1,
    "featured": false
   },
   {
@@ -2648,7 +2638,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c223fb88c91156412984fa0fbc9cbc4e.jpg",
    "rating": "7.8",
-   "shows": 23,
+   "shows": 24,
    "featured": false
   },
   {
@@ -2674,7 +2664,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/dbbca93b5bc659e704617aef0471844d.jpg",
    "rating": "7.5",
-   "shows": 1,
+   "shows": 3,
    "featured": false
   },
   {
@@ -2730,7 +2720,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fc865e2c6ec05b0198d0042618396c95.jpg",
    "rating": "",
-   "shows": 2,
+   "shows": 3,
    "featured": false
   },
   {
@@ -2756,7 +2746,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/f71d429714bf5e9cbd0dd716a34c05a8.jpg",
    "rating": "7.1",
-   "shows": 793,
+   "shows": 923,
    "featured": false
   },
   {
@@ -2770,7 +2760,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/bbba79dae7c19661060b9b2a5019691d.jpg",
    "rating": "",
-   "shows": 2,
+   "shows": 1,
    "featured": false
   },
   {
@@ -2798,6 +2788,20 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/eb845106f553f8adfdb7442a178bf0ee.jpg",
    "rating": "7.7",
+   "shows": 1,
+   "featured": false
+  },
+  {
+   "id": "5503c9820103",
+   "title": "我們不是什麼",
+   "category": "電影",
+   "start": "2026-12-22",
+   "end": "2027-01-21",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/70205",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/690dabe113ee9a47c26cd022878227d3.jpg",
+   "rating": "7.6",
    "shows": 1,
    "featured": false
   },
@@ -2923,8 +2927,8 @@
    "url": "https://wmoov.com/movie/details/71351",
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/264bf78a72862d9250b61dd451f01035.jpg",
-   "rating": "7.8",
-   "shows": 205,
+   "rating": "8.1",
+   "shows": 227,
    "featured": false
   },
   {
@@ -2938,7 +2942,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/3767f78339d0ed0a323360454080c011.jpg",
    "rating": "",
-   "shows": 5,
+   "shows": 6,
    "featured": false
   },
   {
@@ -2994,7 +2998,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2b4d987f63ab238545ea42e86624e5ab.jpg",
    "rating": "8.6",
-   "shows": 8,
+   "shows": 7,
    "featured": false
   },
   {
@@ -3008,7 +3012,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0447ff727ad7a88db717b744f770e574.jpg",
    "rating": "8.2",
-   "shows": 24,
+   "shows": 27,
    "featured": false
   },
   {
@@ -3040,6 +3044,20 @@
    "featured": false
   },
   {
+   "id": "116309f93ac6",
+   "title": "請不走的門神",
+   "category": "電影",
+   "start": "2026-12-22",
+   "end": "2027-01-21",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/74666",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/ae60a652d79fda29f36ef421eeebb848.jpg",
+   "rating": "",
+   "shows": 3,
+   "featured": false
+  },
+  {
    "id": "02d840a25e55",
    "title": "超風",
    "category": "電影",
@@ -3064,7 +3082,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c3743063ed5bf0162aa3e4f80f2c0dee.jpg",
    "rating": "7.5",
-   "shows": 4,
+   "shows": 7,
    "featured": false
   },
   {
@@ -3130,7 +3148,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/906dda63f4694c210bcf5534fedff4b4.jpg",
    "rating": "6.6",
-   "shows": 2,
+   "shows": 1,
    "featured": false
   },
   {
@@ -3144,7 +3162,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/1409bc1489279bfad39e76145b4d6594.jpg",
    "rating": "7",
-   "shows": 27,
+   "shows": 31,
    "featured": false
   },
   {
@@ -4792,18 +4810,6 @@
    "featured": false
   },
   {
-   "id": "124ca6181e2c",
-   "title": "\"HOLIDAY HOUSE\" HYBE MUSIC GROUP 2027 SEASON’S GREETINGS POP-UP",
-   "category": "休閒",
-   "start": "2026-12-30",
-   "end": "2027-01-15",
-   "venue": "ELEMENTS圓方金區",
-   "url": "https://timable.com/zh/event/HYBEMUSICGROUP2027SEASON-SGREETINGSPOP-UP",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_f087aa94-5e85-464e-a4d6-0fb314fe29be-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "14124bf8a142",
    "title": "2026 Dynamic 兒童歌舞劇 — 冬天故事：是誰偷走了許願大樹？",
    "category": "表演藝術",
@@ -5425,6 +5431,18 @@
    "url": "http://www.hkpl.gov.hk/tc/extension-activities/all-events/search?lib_id=1045",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "73581975bd3d",
+   "title": "\"NYE '27\" WIGS OUT 假毛派對",
+   "category": "休閒",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "venue": "香港",
+   "url": "https://timable.com/zh/event/NYE-27-WIGSOUT%E5%81%87%E6%AF%9B%E6%B4%BE%E5%B0%8D",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_6fa489f7-0a8e-4aab-81ea-1000f8fb1e6e-480x600.webp",
    "featured": false
   },
   {
@@ -8728,18 +8746,6 @@
    "featured": false
   },
   {
-   "id": "7cd591796ea1",
-   "title": "《超時空輝耀姬！》1st Anniversary Pop-Up Event 2027",
-   "category": "休閒",
-   "start": "2027-01-12",
-   "end": "2027-02-01",
-   "venue": "朗豪坊 12/F",
-   "url": "https://timable.com/zh/event/%E8%B6%85%E6%99%82%E7%A9%BA%E8%BC%9D%E8%80%80%E5%A7%AC--1stAnniversaryPop-UpEvent",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_01026364-76ec-4d43-bfd7-50e7bae8a804-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "cc52015d13ee",
    "title": "培僑中學80周年校慶活動「八秩薪傳．翰墨光影」聯展",
    "category": "展覽",
@@ -8944,18 +8950,6 @@
    "featured": false
   },
   {
-   "id": "d212c4a8d761",
-   "title": "「如虎願望事務所」市集",
-   "category": "市集",
-   "start": "2027-01-15",
-   "end": "2027-01-17",
-   "venue": "AIRSIDE 3/F及4/F 購物走廊",
-   "url": "https://timable.com/zh/event/%E5%A6%82%E8%99%8E%E9%A1%98%E6%9C%9B%E4%BA%8B%E5%8B%99%E6%89%80-%E5%B8%82%E9%9B%86",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_f4ba131a-7c97-4a21-a195-718d5bb89536-480x593.webp",
-   "featured": false
-  },
-  {
    "id": "21ec1f165622",
    "title": "大狀好友齊唱歌舞音樂會",
    "category": "表演藝術",
@@ -9016,6 +9010,18 @@
    "featured": false
   },
   {
+   "id": "f2b2ae76634a",
+   "title": "陳恆輝《毛皮瑪莉》讀劇演出",
+   "category": "休閒",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "venue": "愛麗絲劇場實驗室",
+   "url": "https://timable.com/zh/event/%E9%99%B3%E6%81%86%E8%BC%9D-%E6%AF%9B%E7%9A%AE%E7%91%AA%E8%8E%89-%E8%AE%80%E5%8A%87%E6%BC%94%E5%87%BA",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_b58b8f0a-8d74-4c04-b02e-dcf72268d21e-480x640.webp",
+   "featured": false
+  },
+  {
    "id": "0b2512eb2076",
    "title": "香港文化中心場地伙伴計劃：滙豐保險承諾呈獻大型舞劇《武道》——李小龍的有法與無限",
    "category": "表演藝術",
@@ -9061,6 +9067,18 @@
    "url": "https://www.lcsd.gov.hk/CE/CulturalService/Programme/tc/multi_arts/programs_2002.html",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "92dd0f8bb796",
+   "title": "「巫師的採購清單」市集",
+   "category": "市集",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "venue": "D2 Place 一期2樓The Space",
+   "url": "https://timable.com/zh/event/%E5%B7%AB%E5%B8%AB%E7%9A%84%E6%8E%A1%E8%B3%BC%E6%B8%85%E5%96%AE-%E5%B8%82%E9%9B%86",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_1833de09-9407-4c09-9cbd-9f81e084a6b0-480x635.webp",
    "featured": false
   },
   {
@@ -9544,6 +9562,18 @@
    "featured": false
   },
   {
+   "id": "81f209ec970e",
+   "title": "「垂直洄游列車: 一啖砂糖一半天堂」展覽 @香港兆基創意書院舊生節 2027",
+   "category": "展覽",
+   "start": "2027-01-21",
+   "end": "2027-02-09",
+   "venue": "香港兆基創意書院 展覽廳",
+   "url": "https://timable.com/zh/event/%E3%80%8C%E5%9E%82%E7%9B%B4%E6%B4%84%E6%B8%B8%E5%88%97%E8%BB%8A%3A%20%E4%B8%80%E5%95%96%E7%A0%82%E7%B3%96%E4%B8%80%E5%8D%8A%E5%A4%A9%E5%A0%82%E3%80%8D%E5%B1%95%E8%A6%BD%20%40%E9%A6%99%E6%B8%AF%E5%85%86%E5%9F%BA%E5%89%B5%E6%84%8F%E6%9B%B8%E9%99%A2%E8%88%8A%E7%94%9F%E7%AF%80%202027",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_261d1c74-80ab-4a86-86a0-aa9c1f449444-480x599.webp",
+   "featured": false
+  },
+  {
    "id": "e32ac4f438ce",
    "title": "世紀金曲獻給你",
    "category": "表演藝術",
@@ -9589,18 +9619,6 @@
    "url": "https://www.lcsd.gov.hk/tc/ticket/index.html",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "1007fc137f5e",
-   "title": "SPICY & WARM: 冬日微溫暖笠笠市集",
-   "category": "市集",
-   "start": "2027-01-22",
-   "end": "2027-01-24",
-   "venue": "AIRSIDE 3/F及4/F 購物走廊",
-   "url": "https://timable.com/zh/event/SPICY-WARM-%E5%86%AC%E6%97%A5%E5%BE%AE%E6%BA%AB%E6%9A%96%E7%AC%A0%E7%AC%A0%E5%B8%82%E9%9B%86",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_726329cb-1dcb-406e-99de-332b3bbe69e1-480x600.webp",
    "featured": false
   },
   {
@@ -9685,18 +9703,6 @@
    "url": "https://www.pphk.org/zh-hant/event/chloe-chua/",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "8af925205969",
-   "title": "1208 Studio六周年感謝祭 2027",
-   "category": "休閒",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "venue": "Simpsons Space",
-   "url": "https://timable.com/zh/event/1208Studio%E5%85%AD%E5%91%A8%E5%B9%B4%E6%84%9F%E8%AC%9D%E7%A5%AD2027",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_a9a61c39-5fdb-424d-803c-a7e679133c22-480x593.webp",
    "featured": false
   },
   {
@@ -9793,18 +9799,6 @@
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190497",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "03952d250a7b",
-   "title": "香港中樂團《周、秦、漢、唐》中國春節民族歐洲巡演前音樂會",
-   "category": "表演藝術",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "venue": "香港大會堂 音樂廳",
-   "url": "https://timable.com/zh/event/%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%A8%82%E5%9C%98-%E5%91%A8-%E7%A7%A6-%E6%BC%A2-%E5%94%90-%E4%B8%AD%E5%9C%8B%E6%98%A5%E7%AF%80%E6%B0%91%E6%97%8F%E6%AD%90%E6%B4%B2%E5%B7%A1%E6%BC%94%E5%89%8D%E9%9F%B3%E6%A8%82%E6%9C%83",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_670284a1-93ad-457b-84da-586cbccbc27f-340x480.webp",
    "featured": false
   },
   {
@@ -10729,6 +10723,18 @@
    "url": "https://www.hk.artsfestival.org/tc/programme/Tristan-and-Yseult?",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "85ae5805181d",
+   "title": "超心動♡宣傳部 \"FOREVER WITH YOU\" 亞洲巡迴演唱會 2027 香港站",
+   "category": "演唱會",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "venue": "TIDES",
+   "url": "https://timable.com/zh/event/%E8%B6%85%E5%BF%83%E5%8B%95-%E5%AE%A3%E5%82%B3%E9%83%A8-FOREVERWITHYOU-%E4%BA%9E%E6%B4%B2%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_a26eb9be-547c-4f1b-9ba2-c77ff97f75ed-480x600.webp",
    "featured": false
   },
   {
