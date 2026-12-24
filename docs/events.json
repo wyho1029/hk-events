@@ -2534,18 +2534,6 @@
    "featured": false
   },
   {
-   "id": "3f3a62e481d4",
-   "title": "Copak x Turbulent x RowdyRoadie x Kolor x 玖拾後 x egariM 「冬之『元』樂‧音樂祭」 2026",
-   "category": "休閒",
-   "start": "2026-12-23",
-   "end": "2026-12-24",
-   "venue": "元朗大會堂 地下 禮堂",
-   "url": "https://timable.com/zh/event/CopakxTurbulentxRowdyRoadiexKolorx%E7%8E%96%E6%8B%BE%E5%BE%8CxegariM%E5%86%AC%E4%B9%8B-%E5%85%83-%E6%A8%82-%E9%9F%B3%E6%A8%82%E7%A5%AD2026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_375bce46-605a-434c-b7ec-b16c3eaa6361-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "a84696831396",
    "title": "亞洲精英舞蹈大賽",
    "category": "表演藝術",
@@ -2618,30 +2606,6 @@
    "featured": false
   },
   {
-   "id": "c90c2c3b02d0",
-   "title": "SoulJase x King \"Duet of Stars\" 平安夜音樂現場",
-   "category": "休閒",
-   "start": "2026-12-24",
-   "end": "2026-12-25",
-   "venue": "Aquabeat",
-   "url": "https://timable.com/zh/event/SoulJasexKing-DuetofStars-%E5%B9%B3%E5%AE%89%E5%A4%9C%E9%9F%B3%E6%A8%82%E7%8F%BE%E5%A0%B4",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_43801814-5d80-4a75-995b-50b9e4ef6d4b-480x853.webp",
-   "featured": false
-  },
-  {
-   "id": "7512cd2a97a6",
-   "title": "Tim & Friends 《平安夜 ALL STAR 棟篤笑 PARTY》",
-   "category": "休閒",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "venue": "The Phoenix 21/F",
-   "url": "https://timable.com/zh/event/Tim-Friends-%E5%B9%B3%E5%AE%89%E5%A4%9CALLSTAR%E6%A3%9F%E7%AF%A4%E7%AC%91PARTY-",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_eb7464f9-2317-439d-a9ce-3aa9e46885bc-480x360.webp",
-   "featured": false
-  },
-  {
    "id": "4f24b3951eb4",
    "title": "《名劇名曲與眾同樂》粵劇折子戲及粵曲演唱會",
    "category": "表演藝術",
@@ -2676,7 +2640,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fb96a8dfc093dbc2e60095b677d071d0.jpg",
    "rating": "7.1",
-   "shows": 18,
+   "shows": 19,
    "featured": false
   },
   {
@@ -2690,7 +2654,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/3070b60637770ad873661cbdb9454294.jpg",
    "rating": "",
-   "shows": 1,
+   "shows": 2,
    "featured": false
   },
   {
@@ -2704,7 +2668,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a805d606ee6243f5d73422e33186470a.jpg",
    "rating": "",
-   "shows": 1,
+   "shows": 2,
    "featured": false
   },
   {
@@ -2718,7 +2682,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/907e89434af6654e19ae087725ab317e.jpg",
    "rating": "7.7",
-   "shows": 18,
+   "shows": 17,
    "featured": false
   },
   {
@@ -2774,7 +2738,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/e62967420d551befe1e27f81b263c0fa.jpg",
    "rating": "",
-   "shows": 5,
+   "shows": 4,
    "featured": false
   },
   {
@@ -2802,7 +2766,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fc865e2c6ec05b0198d0042618396c95.jpg",
    "rating": "",
-   "shows": 1,
+   "shows": 3,
    "featured": false
   },
   {
@@ -2818,18 +2782,6 @@
    "featured": false
   },
   {
-   "id": "e3029152aa12",
-   "title": "張潔瑩 \"my (UN)MERRY Christmas Eve\" 演唱會",
-   "category": "演唱會",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "venue": "藝穗會 奶庫",
-   "url": "https://timable.com/zh/event/%E5%BC%B5%E6%BD%94%E7%91%A9-my-UN-MERRYChristmasEve-%E6%BC%94%E5%94%B1%E6%9C%83",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_b92ec506-a353-4b29-ac75-b616e53a295e-480x640.webp",
-   "featured": false
-  },
-  {
    "id": "3f0726ee5533",
    "title": "復仇者聯盟5：末日降臨",
    "category": "電影",
@@ -2840,7 +2792,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/f71d429714bf5e9cbd0dd716a34c05a8.jpg",
    "rating": "7.2",
-   "shows": 618,
+   "shows": 707,
    "featured": false
   },
   {
@@ -2868,7 +2820,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/aaac747d528c9f6bfcb4e38f12794042.jpg",
    "rating": "",
-   "shows": 3,
+   "shows": 2,
    "featured": false
   },
   {
@@ -2882,7 +2834,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/3bdad077b3d2358f610162d5d2ea3251.jpg",
    "rating": "",
-   "shows": 78,
+   "shows": 97,
    "featured": false
   },
   {
@@ -2900,20 +2852,6 @@
    "featured": false
   },
   {
-   "id": "a7ceeae4bc93",
-   "title": "我們不是陌生人",
-   "category": "電影",
-   "start": "2026-12-24",
-   "end": "2027-01-23",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/74198",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/bef3c6949db4c888ed547bdddd4b0ca4.jpg",
-   "rating": "7.2",
-   "shows": 1,
-   "featured": false
-  },
-  {
    "id": "9f5cc5c33d98",
    "title": "我阿爹想旅行",
    "category": "電影",
@@ -2924,7 +2862,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/86c72ba1c1b1c582b4336e9a4697e6cb.jpg",
    "rating": "7.4",
-   "shows": 5,
+   "shows": 6,
    "featured": false
   },
   {
@@ -2938,7 +2876,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/817acb7b9f39aa68d68fd159a1831090.jpg",
    "rating": "",
-   "shows": 6,
+   "shows": 5,
+   "featured": false
+  },
+  {
+   "id": "b656b61408bb",
+   "title": "星聲夢裡人",
+   "category": "電影",
+   "start": "2026-12-24",
+   "end": "2027-01-23",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/32502",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/def6f82d3e68d32e886edd3b2d7311c5.jpg",
+   "rating": "8.5",
+   "shows": 1,
    "featured": false
   },
   {
@@ -2964,7 +2916,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/264bf78a72862d9250b61dd451f01035.jpg",
    "rating": "8.1",
-   "shows": 187,
+   "shows": 217,
    "featured": false
   },
   {
@@ -2996,20 +2948,6 @@
    "featured": false
   },
   {
-   "id": "733466c92340",
-   "title": "神秘肌膚",
-   "category": "電影",
-   "start": "2026-12-24",
-   "end": "2027-01-23",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/7680",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/4a9de7347f57bd8db8389dfdd05524e2.jpg",
-   "rating": "",
-   "shows": 1,
-   "featured": false
-  },
-  {
    "id": "2312daf01be2",
    "title": "禁戀黑名單",
    "category": "電影",
@@ -3020,7 +2958,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2b4d987f63ab238545ea42e86624e5ab.jpg",
    "rating": "8.6",
-   "shows": 6,
+   "shows": 9,
+   "featured": false
+  },
+  {
+   "id": "4bddd2812c76",
+   "title": "突緣其來",
+   "category": "電影",
+   "start": "2026-12-24",
+   "end": "2027-01-23",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/74665",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/c3136d51caa847d71e1e5ba6bb617c97.jpg",
+   "rating": "",
+   "shows": 2,
    "featured": false
   },
   {
@@ -3034,7 +2986,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0447ff727ad7a88db717b744f770e574.jpg",
    "rating": "8.2",
-   "shows": 13,
+   "shows": 15,
    "featured": false
   },
   {
@@ -3092,17 +3044,17 @@
    "featured": false
   },
   {
-   "id": "02d840a25e55",
-   "title": "超風",
+   "id": "efdf98d4853a",
+   "title": "誰偷走了我的孩子",
    "category": "電影",
    "start": "2026-12-24",
    "end": "2027-01-23",
    "venue": "",
-   "url": "https://wmoov.com/movie/details/73363",
+   "url": "https://wmoov.com/movie/details/74688",
    "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/61ba8e1c08dd7d03d2d8070c6092f2f4.jpg",
-   "rating": "7",
-   "shows": 1,
+   "image": "https://wmoov.com/assets/poster/33252fd34100252ce96f261301537258.jpg",
+   "rating": "",
+   "shows": 3,
    "featured": false
   },
   {
@@ -3116,7 +3068,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/e5966edf5ecd39237026885a369605ae.jpg",
    "rating": "",
-   "shows": 270,
+   "shows": 336,
    "featured": false
   },
   {
@@ -3132,6 +3084,20 @@
    "featured": false
   },
   {
+   "id": "33ca4f495a4e",
+   "title": "野馬九號",
+   "category": "電影",
+   "start": "2026-12-24",
+   "end": "2027-01-23",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/74717",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/5dffab6dd32ab43667f85cc6faa92462.jpg",
+   "rating": "",
+   "shows": 1,
+   "featured": false
+  },
+  {
    "id": "783f01de9cea",
    "title": "青春豬頭少年不會夢到親愛好朋友",
    "category": "電影",
@@ -3142,7 +3108,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c3743063ed5bf0162aa3e4f80f2c0dee.jpg",
    "rating": "7.5",
-   "shows": 1,
+   "shows": 3,
    "featured": false
   },
   {
@@ -3156,7 +3122,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/29a28fe00fe89fa73e735269aa1593a5.jpg",
    "rating": "6.3",
-   "shows": 6,
+   "shows": 7,
    "featured": false
   },
   {
@@ -3170,21 +3136,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/308eb349c8d5aace60bc30a3076cf2fa.jpg",
    "rating": "8.4",
-   "shows": 14,
-   "featured": false
-  },
-  {
-   "id": "681ab20de97d",
-   "title": "鬼影殺神",
-   "category": "電影",
-   "start": "2026-12-24",
-   "end": "2027-01-23",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/73172",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/906dda63f4694c210bcf5534fedff4b4.jpg",
-   "rating": "6.6",
-   "shows": 1,
+   "shows": 16,
    "featured": false
   },
   {
@@ -3198,7 +3150,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/1409bc1489279bfad39e76145b4d6594.jpg",
    "rating": "7",
-   "shows": 25,
+   "shows": 23,
    "featured": false
   },
   {
@@ -3355,18 +3307,6 @@
    "url": "https://www.lcsd.gov.hk/tc/ticket/index.html",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "3a5bbc9f18be",
-   "title": "王芷琪 x 同流《不是馬戲》@玩轉大館馬戲季 2026",
-   "category": "休閒",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "venue": "大館 賽馬會立方",
-   "url": "https://timable.com/zh/event/%E7%8E%8B%E8%8A%B7%E7%90%AAx%E5%90%8C%E6%B5%81-%E4%B8%8D%E6%98%AF%E9%A6%AC%E6%88%B2--%E7%8E%A9%E8%BD%89%E5%A4%A7%E9%A4%A8%E9%A6%AC%E6%88%B2%E5%AD%A32026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_8f5c2e11-233b-4325-9a8d-3a799843c302-480x238.webp",
    "featured": false
   },
   {
@@ -5062,18 +5002,6 @@
    "featured": false
   },
   {
-   "id": "9c55b3a48357",
-   "title": "New Year's Eve Party 除夕倒數派對 2027",
-   "category": "休閒",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "venue": "The Wanch ",
-   "url": "https://timable.com/zh/event/JackYuxLevellingOutxHitParade-NewYear-sEveParty2027-",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_13f63ee8-4977-4a4f-8775-c22702187257-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "0f5186cd3a15",
    "title": "《粵韻傳千秋粵曲演唱會》",
    "category": "表演藝術",
@@ -6043,18 +5971,6 @@
    "url": "http://www.hkpl.gov.hk/tc/extension-activities/all-events/search?lib_id=78",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "c079fb596544",
-   "title": "星合有限公司「釘孤枝熱血大亂鬥」@玩轉大館馬戲季 2026",
-   "category": "休閒",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "venue": "大館 洗衣場石階",
-   "url": "https://timable.com/zh/event/%E6%98%9F%E5%90%88%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E9%87%98%E5%AD%A4%E6%9E%9D%E7%86%B1%E8%A1%80%E5%A4%A7%E4%BA%82%E9%AC%A5--%E7%8E%A9%E8%BD%89%E5%A4%A7%E9%A4%A8%E9%A6%AC%E6%88%B2%E5%AD%A32026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_59739fa3-3ef3-409e-b660-b6b5019d8cbd-480x239.webp",
    "featured": false
   },
   {
@@ -9370,18 +9286,6 @@
    "featured": false
   },
   {
-   "id": "cb8f9e781b76",
-   "title": "MAMASMART 新春手作市集 2027",
-   "category": "市集",
-   "start": "2027-01-23",
-   "end": "2027-01-31",
-   "venue": "荃灣廣場2/F 長廊",
-   "url": "https://timable.com/zh/event/MAMASMART%E6%96%B0%E6%98%A5%E6%89%8B%E4%BD%9C%E5%B8%82%E9%9B%862027",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_ca22730c-fc47-4dd4-9d5e-6dea0e4912fe-480x480.webp",
-   "featured": false
-  },
-  {
    "id": "936aa7b57224",
    "title": "《疊疊不休蔓蔓舞》",
    "category": "休閒",
@@ -10414,18 +10318,6 @@
    "featured": false
   },
   {
-   "id": "8eff18d4e3bf",
-   "title": "香港寵物節 2027",
-   "category": "休閒",
-   "start": "2027-02-18",
-   "end": "2027-02-21",
-   "venue": "香港會議展覽中心 展覽廳1",
-   "url": "https://timable.com/zh/event/%E9%A6%99%E6%B8%AF%E5%AF%B5%E7%89%A9%E7%AF%802027",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_b4e4a53c-4671-464a-926e-6c4292e08709-480x480.webp",
-   "featured": false
-  },
-  {
    "id": "712f8274e393",
    "title": "牛池灣文娛中心場地伙伴計劃:《亞洲當代舞匯》",
    "category": "休閒",
@@ -10558,6 +10450,30 @@
    "featured": false
   },
   {
+   "id": "3358f705dacb",
+   "title": "亞當・彭德爾頓「與我同在」展覽",
+   "category": "展覽",
+   "start": "2027-02-26",
+   "end": "2027-05-30",
+   "venue": "大館 賽馬會藝方",
+   "url": "https://timable.com/zh/event/%E4%BA%9E%E7%95%B6-%E5%BD%AD%E5%BE%B7%E7%88%BE%E9%A0%93-%E8%88%87%E6%88%91%E5%90%8C%E5%9C%A8-%E5%B1%95%E8%A6%BD",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_a4e74837-8346-494e-9002-f7991a33a163-480x240.webp",
+   "featured": false
+  },
+  {
+   "id": "031d25cfd226",
+   "title": "王拓「無人為證」展覽",
+   "category": "展覽",
+   "start": "2027-02-26",
+   "end": "2027-05-30",
+   "venue": "大館 賽馬會藝方",
+   "url": "https://timable.com/zh/event/%E7%8E%8B%E6%8B%93-%E7%84%A1%E4%BA%BA%E7%82%BA%E8%AD%89-%E5%B1%95%E8%A6%BD",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_55fdf28e-8a50-4c07-aa62-21745054bf59-480x240.webp",
+   "featured": false
+  },
+  {
    "id": "2f77d5ec478b",
    "title": "第五十五屆香港藝術節：音樂劇場《崔斯坦與伊索爾德》",
    "category": "表演藝術",
@@ -10567,18 +10483,6 @@
    "url": "https://www.hk.artsfestival.org/tc/programme/Tristan-and-Yseult?",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "240e00fa942b",
-   "title": "《心樂集: 青蔥篇》音樂會",
-   "category": "表演藝術",
-   "start": "2027-02-27",
-   "end": "2027-02-27",
-   "venue": "香港中樂團 演奏廳",
-   "url": "https://timable.com/zh/event/%E5%BF%83%E6%A8%82%E9%9B%86-%E9%9D%92%E8%94%A5%E7%AF%87-%E9%9F%B3%E6%A8%82%E6%9C%83",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_8bb1eadd-f44a-40a5-a63b-08cf769318bd-340x480.webp",
    "featured": false
   },
   {
@@ -11110,6 +11014,30 @@
    "featured": false
   },
   {
+   "id": "4a4c2ccde673",
+   "title": "高倩彤 個人展覽",
+   "category": "展覽",
+   "start": "2027-07-09",
+   "end": "2027-10-10",
+   "venue": "大館 賽馬會藝方",
+   "url": "https://timable.com/zh/event/%E9%AB%98%E5%80%A9%E5%BD%A4%E5%80%8B%E4%BA%BA%E5%B1%95%E8%A6%BD",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_444d31fb-f672-43aa-aef9-9c0c302515f7-480x240.webp",
+   "featured": false
+  },
+  {
+   "id": "0b494c5aa755",
+   "title": "麗娜．拉蓓利代「我們以小時構築歲月」展覽",
+   "category": "展覽",
+   "start": "2027-07-09",
+   "end": "2027-10-10",
+   "venue": "大館 賽馬會藝方",
+   "url": "https://timable.com/zh/event/%E9%BA%97%E5%A8%9C-%E6%8B%89%E8%93%93%E5%88%A9%E4%BB%A3-%E6%88%91%E5%80%91%E4%BB%A5%E5%B0%8F%E6%99%82%E6%A7%8B%E7%AF%89%E6%AD%B2%E6%9C%88%E5%B1%95%E8%A6%BD",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_bf743688-f598-4d94-8d1f-8ca10e4dd372-480x239.webp",
+   "featured": false
+  },
+  {
    "id": "624a127eeaa1",
    "title": "Justin Bieber \"THE ERAS\" 世界巡迴演唱會 2027 香港站",
    "category": "演唱會",
@@ -11119,6 +11047,30 @@
    "url": "https://timable.com/zh/event/JustinBieber-THEERAS-%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
    "source": "Timable",
    "image": "https://static.timable.com/image_c6909882-eed8-4b89-bc6a-cba36edaf281-480x480.webp",
+   "featured": false
+  },
+  {
+   "id": "ba247ee097ae",
+   "title": "唐納天 個人展覽",
+   "category": "展覽",
+   "start": "2027-11-19",
+   "end": "2028-02-13",
+   "venue": "大館 賽馬會藝方",
+   "url": "https://timable.com/zh/event/%E5%94%90%E7%B4%8D%E5%A4%A9%E5%80%8B%E4%BA%BA%E5%B1%95%E8%A6%BD",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_d975bd60-bfef-43c2-bb52-7a0811e94b5e-480x240.webp",
+   "featured": false
+  },
+  {
+   "id": "d30e3eccbddb",
+   "title": "約翰・巴爾代薩里 個人展覽",
+   "category": "展覽",
+   "start": "2027-11-19",
+   "end": "2028-02-13",
+   "venue": "大館 賽馬會藝方",
+   "url": "https://timable.com/zh/event/%E7%B4%84%E7%BF%B0-%E5%B7%B4%E7%88%BE%E4%BB%A3%E8%96%A9%E9%87%8C%E5%80%8B%E4%BA%BA%E5%B1%95%E8%A6%BD",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_a733d2c4-c5c0-4551-8931-d17172d3c69e-480x241.webp",
    "featured": false
   }
  ]
