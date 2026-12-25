@@ -2522,18 +2522,6 @@
    "featured": false
   },
   {
-   "id": "504e628893a0",
-   "title": "\"Christmas Special Live\" 聖誕音樂演出 2026",
-   "category": "休閒",
-   "start": "2026-12-24",
-   "end": "2026-12-25",
-   "venue": "西九文化區 留白 Live House ",
-   "url": "https://timable.com/zh/event/ChristmasSpecialLive-%E8%81%96%E8%AA%95%E9%9F%B3%E6%A8%82%E6%BC%94%E5%87%BA2026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_9161eddd-aa65-4eaf-bd91-2ca5760da51c-480x600.webp",
-   "featured": false
-  },
-  {
    "id": "b9ebdb0d13d3",
    "title": "\"PAWS AT THE PIER\" 人寵聖誕嘉年華 2026",
    "category": "休閒",
@@ -2579,30 +2567,6 @@
    "url": "https://poptheatre.hk/blog/%e6%99%ae-%e5%8a%87%e5%a0%b4-%e8%81%96%e8%aa%95%e5%90%88%e5%ae%b6%e6%ad%a1%e9%9f%b3%e6%a8%82%e5%8a%87%e5%a0%b4%e3%80%8acinderella-%e8%81%96%e8%aa%95%e5%a5%87%e7%b7%a3%e3%80%8b/",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "5e7550563502",
-   "title": "Cadenza Harps 弦穎豎琴聖誕音樂會 2026",
-   "category": "表演藝術",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "venue": "香港大會堂 高座8樓演奏廳",
-   "url": "https://timable.com/zh/event/CadenzaHarps%E5%BC%A6%E7%A9%8E%E8%B1%8E%E7%90%B4%E8%81%96%E8%AA%95%E9%9F%B3%E6%A8%82%E6%9C%832026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_7fe06499-4b13-423d-af3a-9d1c9a885300-480x595.webp",
-   "featured": false
-  },
-  {
-   "id": "3de9049f8fa7",
-   "title": "RE.FES vol.7: Christmas 演唱會 2026",
-   "category": "演唱會",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "venue": "香港",
-   "url": "https://timable.com/zh/event/RE-FESvol-7-Christmas%E6%BC%94%E5%94%B1%E6%9C%832026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_a7c43a1f-6150-4a45-a481-8bb9ee97b84b-480x600.webp",
    "featured": false
   },
   {
@@ -2654,18 +2618,6 @@
    "featured": false
   },
   {
-   "id": "02a164d8674e",
-   "title": "《四季・璀璨聖誕》李宥珍 聖誕音樂會",
-   "category": "表演藝術",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "venue": "香港文化中心 音樂廳",
-   "url": "https://timable.com/zh/event/%E5%9B%9B%E5%AD%A3-%E7%92%80%E7%92%A8%E8%81%96%E8%AA%95-%E6%9D%8E%E5%AE%A5%E7%8F%8D%E8%81%96%E8%AA%95%E9%9F%B3%E6%A8%82%E6%9C%83",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_200e5745-cfdc-415b-add2-c5dbcd611163-480x679.webp",
-   "featured": false
-  },
-  {
    "id": "bd965f889edf",
    "title": "「愉景灣可可聖誕村」露天市集 2026",
    "category": "市集",
@@ -2690,18 +2642,6 @@
    "featured": false
   },
   {
-   "id": "c52926998fa7",
-   "title": "「藝動聖誕」Magic Show 2026",
-   "category": "休閒",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "venue": "賽馬會創意藝術中心 黑盒劇場",
-   "url": "https://timable.com/zh/event/%E8%97%9D%E5%8B%95%E8%81%96%E8%AA%95-MagicShow2026",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_2ea1ffaf-82b7-4c68-906a-1ab042515316-480x720.webp",
-   "featured": false
-  },
-  {
    "id": "0be99bbd21e3",
    "title": "一切如你所見",
    "category": "電影",
@@ -2712,7 +2652,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/fb96a8dfc093dbc2e60095b677d071d0.jpg",
    "rating": "7.1",
-   "shows": 17,
+   "shows": 18,
+   "featured": false
+  },
+  {
+   "id": "0f5473845b38",
+   "title": "以你的名字呼喚我",
+   "category": "電影",
+   "start": "2026-12-25",
+   "end": "2027-01-24",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/38363",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/6bdd9ae9c245a242dfd9f705a90ee816.jpg",
+   "rating": "8",
+   "shows": 1,
    "featured": false
   },
   {
@@ -2726,7 +2680,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/3070b60637770ad873661cbdb9454294.jpg",
    "rating": "",
-   "shows": 2,
+   "shows": 4,
+   "featured": false
+  },
+  {
+   "id": "d95611b16648",
+   "title": "劇場版 CHIIKAWA 人魚島的秘密",
+   "category": "電影",
+   "start": "2026-12-25",
+   "end": "2027-01-24",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/71151",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/e048b1d5dd8fd89f14b27e7fd9437ce8.jpg",
+   "rating": "7.4",
+   "shows": 3,
    "featured": false
   },
   {
@@ -2740,7 +2708,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/a805d606ee6243f5d73422e33186470a.jpg",
    "rating": "",
-   "shows": 1,
+   "shows": 2,
    "featured": false
   },
   {
@@ -2754,7 +2722,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/907e89434af6654e19ae087725ab317e.jpg",
    "rating": "7.7",
-   "shows": 13,
+   "shows": 15,
    "featured": false
   },
   {
@@ -2796,7 +2764,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/3733ac9714b05e8a9dd42b255d642a54.jpg",
    "rating": "",
-   "shows": 6,
+   "shows": 5,
    "featured": false
   },
   {
@@ -2810,7 +2778,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/e62967420d551befe1e27f81b263c0fa.jpg",
    "rating": "",
-   "shows": 4,
+   "shows": 3,
    "featured": false
   },
   {
@@ -2876,7 +2844,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/f71d429714bf5e9cbd0dd716a34c05a8.jpg",
    "rating": "7.2",
-   "shows": 612,
+   "shows": 696,
    "featured": false
   },
   {
@@ -2904,7 +2872,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/aaac747d528c9f6bfcb4e38f12794042.jpg",
    "rating": "",
-   "shows": 2,
+   "shows": 3,
    "featured": false
   },
   {
@@ -2918,21 +2886,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/3bdad077b3d2358f610162d5d2ea3251.jpg",
    "rating": "",
-   "shows": 83,
-   "featured": false
-  },
-  {
-   "id": "b498d166e9a6",
-   "title": "懺悔有時",
-   "category": "電影",
-   "start": "2026-12-25",
-   "end": "2027-01-24",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/74085",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/eb845106f553f8adfdb7442a178bf0ee.jpg",
-   "rating": "7.7",
-   "shows": 1,
+   "shows": 103,
    "featured": false
   },
   {
@@ -2946,7 +2900,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/86c72ba1c1b1c582b4336e9a4697e6cb.jpg",
    "rating": "7.4",
-   "shows": 6,
+   "shows": 7,
    "featured": false
   },
   {
@@ -2960,7 +2914,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/817acb7b9f39aa68d68fd159a1831090.jpg",
    "rating": "",
-   "shows": 5,
+   "shows": 6,
+   "featured": false
+  },
+  {
+   "id": "b656b61408bb",
+   "title": "星聲夢裡人",
+   "category": "電影",
+   "start": "2026-12-25",
+   "end": "2027-01-24",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/32502",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/def6f82d3e68d32e886edd3b2d7311c5.jpg",
+   "rating": "8.5",
+   "shows": 1,
    "featured": false
   },
   {
@@ -2974,7 +2942,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/264bf78a72862d9250b61dd451f01035.jpg",
    "rating": "8.1",
-   "shows": 185,
+   "shows": 207,
    "featured": false
   },
   {
@@ -2988,7 +2956,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/3767f78339d0ed0a323360454080c011.jpg",
    "rating": "",
-   "shows": 4,
+   "shows": 2,
    "featured": false
   },
   {
@@ -3040,7 +3008,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2b4d987f63ab238545ea42e86624e5ab.jpg",
    "rating": "8.6",
-   "shows": 9,
+   "shows": 8,
    "featured": false
   },
   {
@@ -3054,7 +3022,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c3136d51caa847d71e1e5ba6bb617c97.jpg",
    "rating": "",
-   "shows": 2,
+   "shows": 1,
    "featured": false
   },
   {
@@ -3080,7 +3048,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/0447ff727ad7a88db717b744f770e574.jpg",
    "rating": "8.2",
-   "shows": 9,
+   "shows": 14,
    "featured": false
   },
   {
@@ -3094,7 +3062,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/2348b2a1d748b8fbe124af8656abd27e.jpg",
    "rating": "7",
-   "shows": 4,
+   "shows": 5,
    "featured": false
   },
   {
@@ -3110,6 +3078,20 @@
    "featured": false
   },
   {
+   "id": "0edeec55c667",
+   "title": "藍宇",
+   "category": "電影",
+   "start": "2026-12-25",
+   "end": "2027-01-24",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/9330",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/1175474152dd74da945ccb3790d9bb41.jpg",
+   "rating": "7.7",
+   "shows": 1,
+   "featured": false
+  },
+  {
    "id": "e482d577090b",
    "title": "蚣心計",
    "category": "電影",
@@ -3120,20 +3102,6 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/4e0555a61b98b974163202534082d55b.jpg",
    "rating": "7.4",
-   "shows": 1,
-   "featured": false
-  },
-  {
-   "id": "160f671fcebe",
-   "title": "衰鬼聖誕頌",
-   "category": "電影",
-   "start": "2026-12-25",
-   "end": "2027-01-24",
-   "venue": "",
-   "url": "https://wmoov.com/movie/details/72804",
-   "source": "wmoov",
-   "image": "https://wmoov.com/assets/poster/4fea0928cd2c4fbff14609da6d92f52a.jpg",
-   "rating": "7",
    "shows": 1,
    "featured": false
   },
@@ -3172,7 +3140,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/33252fd34100252ce96f261301537258.jpg",
    "rating": "",
-   "shows": 3,
+   "shows": 4,
+   "featured": false
+  },
+  {
+   "id": "02d840a25e55",
+   "title": "超風",
+   "category": "電影",
+   "start": "2026-12-25",
+   "end": "2027-01-24",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/73363",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/61ba8e1c08dd7d03d2d8070c6092f2f4.jpg",
+   "rating": "7",
+   "shows": 1,
    "featured": false
   },
   {
@@ -3186,7 +3168,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/e5966edf5ecd39237026885a369605ae.jpg",
    "rating": "",
-   "shows": 270,
+   "shows": 332,
    "featured": false
   },
   {
@@ -3226,7 +3208,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/c3743063ed5bf0162aa3e4f80f2c0dee.jpg",
    "rating": "7.5",
-   "shows": 1,
+   "shows": 3,
    "featured": false
   },
   {
@@ -3240,7 +3222,21 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/29a28fe00fe89fa73e735269aa1593a5.jpg",
    "rating": "6.3",
-   "shows": 6,
+   "shows": 7,
+   "featured": false
+  },
+  {
+   "id": "56f7bf4e3959",
+   "title": "面試特攻隊",
+   "category": "電影",
+   "start": "2026-12-25",
+   "end": "2027-01-24",
+   "venue": "",
+   "url": "https://wmoov.com/movie/details/74694",
+   "source": "wmoov",
+   "image": "https://wmoov.com/assets/poster/59d503cd7f548a171ea48c83533efae0.jpg",
+   "rating": "",
+   "shows": 4,
    "featured": false
   },
   {
@@ -3254,7 +3250,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/308eb349c8d5aace60bc30a3076cf2fa.jpg",
    "rating": "8.4",
-   "shows": 15,
+   "shows": 16,
    "featured": false
   },
   {
@@ -3268,7 +3264,7 @@
    "source": "wmoov",
    "image": "https://wmoov.com/assets/poster/1409bc1489279bfad39e76145b4d6594.jpg",
    "rating": "7",
-   "shows": 22,
+   "shows": 30,
    "featured": false
   },
   {
