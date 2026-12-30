@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "events": [
   {
    "id": "8064257d2f3f",
@@ -1879,7 +1879,7 @@
    "category": "市集",
    "start": "2026-12-18",
    "end": "2027-01-03",
-   "venue": "啟德體育園 東營 ⁣",
+   "venue": "啟德體育園",
    "url": "https://timable.com/zh/event/MerryBalloonPark%E5%A4%A7%E5%9E%8BIP%E6%B0%A3%E7%90%83%E5%B8%82%E9%9B%86",
    "source": "Timable",
    "image": "https://static.timable.com/image_eda07348-7387-449e-b3f2-70f91d131d8e-480x320.webp",
@@ -5135,7 +5135,7 @@
   },
   {
    "id": "1fde352f0c79",
-   "title": "郭富城 \"ICONIC MOMENT\" 啟德跨年演唱會26/27 香港站 演唱會 2026",
+   "title": "郭富城 \"ICONIC MOMENT\" 啟德跨年演唱會26/27 香港站",
    "category": "演唱會",
    "start": "2026-12-31",
    "end": "2027-01-01",
@@ -5335,18 +5335,6 @@
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190483",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "6a9803b08ea4",
-   "title": "維港新年市集 2027",
-   "category": "市集",
-   "start": "2027-01-01",
-   "end": "2027-02-14",
-   "venue": "香港海事博物館 賽馬會海事廣場",
-   "url": "https://timable.com/zh/event/%E7%B6%AD%E6%B8%AF%E6%96%B0%E5%B9%B4%E5%B8%82%E9%9B%862027",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_e84bdc2f-69a4-4b18-bccc-a59d441f93e2-480x637.webp",
    "featured": false
   },
   {
@@ -5611,6 +5599,18 @@
    "url": "https://www.hkbarwoymt.com/tc",
    "source": "康文署",
    "image": "",
+   "featured": false
+  },
+  {
+   "id": "773829857148",
+   "title": "浪花文創市集 @香港海洋文學閱讀嘉年華 2027",
+   "category": "市集",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "venue": "灣仔茂蘿街七號地下",
+   "url": "https://timable.com/zh/event/%E6%B5%AA%E8%8A%B1%E6%96%87%E5%89%B5%E5%B8%82%E9%9B%86-%E9%A6%99%E6%B8%AF%E6%B5%B7%E6%B4%8B%E6%96%87%E5%AD%B8%E9%96%B1%E8%AE%80%E5%98%89%E5%B9%B4%E8%8F%AF2027",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_a691919d-daad-4858-992f-213485587e07-480x600.webp",
    "featured": false
   },
   {
@@ -6214,6 +6214,18 @@
    "featured": false
   },
   {
+   "id": "5c72a1e6fac1",
+   "title": "《英雄本色》再會英雄四十周年展覽",
+   "category": "展覽",
+   "start": "2027-01-08",
+   "end": "2027-01-31",
+   "venue": "海港城美術館",
+   "url": "https://timable.com/zh/event/%E8%8B%B1%E9%9B%84%E6%9C%AC%E8%89%B2-%E5%86%8D%E6%9C%83%E8%8B%B1%E9%9B%84%E5%9B%9B%E5%8D%81%E5%91%A8%E5%B9%B4%E5%B1%95%E8%A6%BD",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_83f9c033-82e8-4e79-bada-2e35dd593829-480x622.webp",
+   "featured": false
+  },
+  {
    "id": "1e67316ff913",
    "title": "五味人生—意大利風情：《生命中的最痛》（4K修復版）",
    "category": "休閒",
@@ -6682,6 +6694,18 @@
    "featured": false
   },
   {
+   "id": "1ea79dd20194",
+   "title": "Maru Z x Aconitine Schale x M.A.D x NOVA \"Feel Alive\" 專輯發佈會 2027",
+   "category": "休閒",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "venue": "旺角",
+   "url": "https://timable.com/zh/event/MaruZxAconitineSchalexM-A-DxNOVA-FeelAlive-%E5%B0%88%E8%BC%AF%E7%99%BC%E4%BD%88%E6%9C%832027",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_990ed03a-820d-42a5-acb4-67f376b611f6-480x639.webp",
+   "featured": false
+  },
+  {
    "id": "ee0b2d3b65b2",
    "title": "《漢字的奧秘》巡迴展覽",
    "category": "展覽",
@@ -6799,18 +6823,6 @@
    "url": "https://www.hkphil.org/tc/concert/lang-lang-piano-recital",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "7b36cad3fb0c",
-   "title": "黃馨「星群與小羊之歌」個展",
-   "category": "展覽",
-   "start": "2027-01-13",
-   "end": "2027-01-22",
-   "venue": "WUREAREA",
-   "url": "https://timable.com/zh/event/%E9%BB%83%E9%A6%A8-%E6%98%9F%E7%BE%A4%E8%88%87%E5%B0%8F%E7%BE%8A%E4%B9%8B%E6%AD%8C-%E5%80%8B%E5%B1%95",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_e96003ae-245a-45fd-9562-3328fa2ab18b-480x596.webp",
    "featured": false
   },
   {
@@ -7330,6 +7342,18 @@
    "featured": false
   },
   {
+   "id": "f2e0cbd2d5bd",
+   "title": "「油蔴地警署光影之旅」第二期展覽",
+   "category": "展覽",
+   "start": "2027-01-18",
+   "end": "2027-03-01",
+   "venue": "舊油麻地警署",
+   "url": "https://timable.com/zh/event/%E6%B2%B9%E8%94%B4%E5%9C%B0%E8%AD%A6%E7%BD%B2%E5%85%89%E5%BD%B1%E4%B9%8B%E6%97%85-%E7%AC%AC%E4%BA%8C%E6%9C%9F%E5%B1%95%E8%A6%BD",
+   "source": "Timable",
+   "image": "https://static.timable.com/image_f90879f2-0a2c-442e-92f5-8667660924f2-480x600.webp",
+   "featured": false
+  },
+  {
    "id": "2210c21eff12",
    "title": "容祖兒 \"Aura\" 巡迴演唱會 2027 香港站 @啟德主場館",
    "category": "演唱會",
@@ -7687,18 +7711,6 @@
    "url": "https://www.pphk.org/zh-hant/event/chloe-chua/",
    "source": "康文署",
    "image": "",
-   "featured": false
-  },
-  {
-   "id": "8ef039a6a444",
-   "title": "GO PARK 年宵市集 2027",
-   "category": "市集",
-   "start": "2027-01-23",
-   "end": "2027-01-24",
-   "venue": "西沙GO PARK 中央廣場 ",
-   "url": "https://timable.com/zh/event/GOPARK%E5%B9%B4%E5%AE%B5%E5%B8%82%E9%9B%862027",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_1f894363-a9af-41ba-8ac2-35d9595dc972-480x335.webp",
    "featured": false
   },
   {
@@ -8926,18 +8938,6 @@
    "featured": false
   },
   {
-   "id": "8e3c3336ba4f",
-   "title": "Chill Market「Q彈系浪漫」情人節甜蜜蜜市集",
-   "category": "市集",
-   "start": "2027-02-12",
-   "end": "2027-02-21",
-   "venue": "AIRSIDE 3/F及4/F 購物走廊",
-   "url": "https://timable.com/zh/event/ChillMarket-Q%E5%BD%88%E7%B3%BB%E6%B5%AA%E6%BC%AB-%E6%83%85%E4%BA%BA%E7%AF%80%E7%94%9C%E8%9C%9C%E8%9C%9C%E5%B8%82%E9%9B%86",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_a1e4a460-114f-43a4-984c-dfb9146ebeb3-480x480.webp",
-   "featured": false
-  },
-  {
    "id": "99229f539adc",
    "title": "粵樂名曲欣賞會",
    "category": "休閒",
@@ -9430,15 +9430,15 @@
    "featured": false
   },
   {
-   "id": "1688f9ec6a16",
-   "title": "MoritaSaki in the pool \"KIDCORE SCULPTURE\" 亞洲巡迴演唱會 2027 香港站",
+   "id": "a2fe0931c227",
+   "title": "機少 \"Fighter\" 亞洲巡迴演唱會 2027 香港站",
    "category": "演唱會",
    "start": "2027-03-14",
    "end": "2027-03-14",
-   "venue": "MOM Livehouse",
-   "url": "https://timable.com/zh/event/MoritaSakiinthepool-KIDCORESCULPTURE-%E4%BA%9E%E6%B4%B2%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
+   "venue": "自由空間",
+   "url": "https://timable.com/zh/event/%E6%A9%9F%E5%B0%91-Fighter-%E4%BA%9E%E6%B4%B2%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
    "source": "Timable",
-   "image": "https://static.timable.com/image_fe00b819-8be8-4bd7-9f0f-4cfa563cfc3f-480x635.webp",
+   "image": "https://static.timable.com/image_462bd252-b899-465d-b4df-cea59f905529-480x640.webp",
    "featured": false
   },
   {
@@ -9607,18 +9607,6 @@
    "url": "https://timable.com/zh/event/TAEYEON-F-L-Y--%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%83%E9%A6%99%E6%B8%AF%E7%AB%992027",
    "source": "Timable",
    "image": "https://static.timable.com/image_a4bac310-a815-4a37-a3ef-6b6dccb75534-480x640.webp",
-   "featured": false
-  },
-  {
-   "id": "5ba095daf875",
-   "title": "あやぽんず* \"Ayaponzu Oneman Live\" 個人演唱會 2027 香港站",
-   "category": "演唱會",
-   "start": "2027-03-27",
-   "end": "2027-03-27",
-   "venue": "MOM Livehouse",
-   "url": "https://timable.com/zh/event/------AyaponzuOnemanLive-%E5%80%8B%E4%BA%BA%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF%E7%AB%99",
-   "source": "Timable",
-   "image": "https://static.timable.com/image_58dfa3b7-c6ce-42e4-b7a2-f85b700e9c67-480x593.webp",
    "featured": false
   },
   {
